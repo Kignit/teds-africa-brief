@@ -1,7 +1,1250 @@
 {
-  "updatedAt": "2026-12-29T14:39:46.516Z",
+  "updatedAt": "2026-12-30T13:46:01.141Z",
   "windowMs": 259200000,
   "items": [
+    {
+      "id": "src.businessday_ng:euip75",
+      "sourceId": "src.businessday_ng",
+      "title": "Inside 10 executives behind Nigeria’s oil & gas shift in 2026",
+      "summary": "Nigeria’s oil industry is ending 2026 with new investment pledges, bigger local producers and a refinery running at a scale\nread more Inside 10 executives behind Nigeria’s oil & gas shift in 2026",
+      "url": "https://businessday.ng/energy/article/inside-10-executives-behind-nigerias-oil-gas-shift-in-2026/",
+      "publishedAt": "2026-12-30T13:24:19.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.nairametrics_ng:15fyga6",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Airtel secures NCC approval for 20MHz NTEL spectrum acquisition",
+      "summary": "Airtel Nigeria has secured final regulatory approval from the Nigerian Communications Commission (NCC) to acquire 20MHz of spectrum previously assigned to NATCOM Development and Investment Limited, the operator of NTEL, as competition for network capacity intensifies in Nigeria’s telecommunications industry.\nThe post Airtel secures NCC approval for 20MHz NTEL spectrum acquisition appeared first on",
+      "url": "https://nairametrics.com/2026/12/30/airtel-secures-ncc-approval-for-20mhz-ntel-spectrum-acquisition/",
+      "publishedAt": "2026-12-30T13:23:18.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.moneyweb_za:8gy7ru",
+      "sourceId": "src.moneyweb_za",
+      "title": "Absa’s online stockbroking platform still dead",
+      "summary": "No official word yet from Absa as to what has gone wrong and when users will be able to access their share trading accounts.",
+      "url": "https://www.moneyweb.co.za/news/companies-and-deals/absas-online-stockbroking-platform-still-dead/",
+      "publishedAt": "2026-12-30T13:22:41.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.ethiopianbusinessreview_et:1ooj51n",
+      "sourceId": "src.ethiopianbusinessreview_et",
+      "title": "Cassation Bench Warns Against Using Gift Transfers to Shield Assets From Creditors",
+      "summary": "#EBR_News Dec 30, 2026 The Federal Supreme Court’s Cassation Bench has addressed attempts by debtors to shield assets from creditors by transferring property to relatives or other third parties as gifts, highlighting that a change in legal ownership does not necessarily prevent property from being considered in efforts to recover an outstanding debt. The issue […]",
+      "url": "https://ethiopianbusinessreview.net/cassation-bench-warns-against-using-gift-transfers-to-shield-assets-from-creditors/",
+      "publishedAt": "2026-12-30T13:16:50.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.premiumtimes_ng:4z2m3b",
+      "sourceId": "src.premiumtimes_ng",
+      "title": "Reflections on Kingsley Chinda’s Pragmatic Politics By Ike Okonta",
+      "summary": "When the Nigerian armed forces shamefully handed over power to civilians in 1999 and scurried back to the barracks, the debate within civil society organisations that had played a powerful role in bringing about this epochal event was whether they should participate in the politics of the Fourth Republic just dawned. Some, like Gani Fawehinmi […]\nThe post Reflections on Kingsley Chinda’s Pragmatic",
+      "url": "https://www.premiumtimesng.com/business/business-insights/935787-reflections-on-kingsley-chindas-pragmatic-politics-by-ike-okonta.html",
+      "publishedAt": "2026-12-30T13:16:19.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.businessday_ng:1lqa6qd",
+      "sourceId": "src.businessday_ng",
+      "title": "FG takes wheat drive to Bauchi as programme reaches fifth state",
+      "summary": "The Federal Government has extended its Project WHEAT-NESS intervention to Bauchi State, distributing improved wheat seeds, fertiliser, knapsack sprayers and\nread more FG takes wheat drive to Bauchi as programme reaches fifth state",
+      "url": "https://businessday.ng/agriculture/article/fg-takes-wheat-drive-to-bauchi-as-programme-reaches-fifth-state/",
+      "publishedAt": "2026-12-30T13:15:44.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.nairametrics_ng:5w9xdy",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Nigeria’s new VAT order: Who actually benefits from the relief?",
+      "summary": "Three friends, unified in their battle against poverty, decided to go and seek help with their mentor who also doubles as their spiritual leader.\nThe post Nigeria’s new VAT order: Who actually benefits from the relief? appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/nigerias-new-vat-order-who-actually-benefits-from-the-relief/",
+      "publishedAt": "2026-12-30T12:47:46.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.businessday_ng:9zp0un",
+      "sourceId": "src.businessday_ng",
+      "title": "55 arrested as police hunt sponsors, fleeing suspects after Atiku rally violence",
+      "summary": "Police in Kaduna are hunting for fleeing accomplices, sponsors, and collaborators of 55 suspects arrested over alleged political violence during\nread more 55 arrested as police hunt sponsors, fleeing suspects after Atiku rally violence",
+      "url": "https://businessday.ng/politics/article/55-arrested-as-police-hunt-sponsors-fleeing-suspects-after-atiku-rally-violence/",
+      "publishedAt": "2026-12-30T12:46:30.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.businessday_ng:1gjef5q",
+      "sourceId": "src.businessday_ng",
+      "title": "Political tensions escalate in Kano ahead of 2027 polls following reported attack on campaign group",
+      "summary": "At least three people were reportedly stabbed, and several vehicles were vandalised, after suspected thugs attacked members of the ‘Tinubu\nread more  Political tensions escalate in Kano ahead of 2027 polls following reported attack on campaign group",
+      "url": "https://businessday.ng/politics/article/political-tensions-escalate-in-kano-ahead-of-2027-polls-following-reported-attack-on-campaign-group/",
+      "publishedAt": "2026-12-30T12:42:11.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.businessday_ng:1fjfe0h",
+      "sourceId": "src.businessday_ng",
+      "title": "Armed men kill COCIN pastor in Plateau",
+      "summary": "Armed men have killed an assistant pastor of the Church of Christ in Nations, COCIN, LCC Wang Mbar, while he\nread more Armed men kill COCIN pastor in Plateau",
+      "url": "https://businessday.ng/news-2/article/armed-men-kill-cocin-pastor-in-plateau/",
+      "publishedAt": "2026-12-30T12:41:19.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.ethiopianbusinessreview_et:1mr2yo0",
+      "sourceId": "src.ethiopianbusinessreview_et",
+      "title": "ROX Capital Plans US$425 Million Battery Storage Expansion in Ethiopia and Uganda",
+      "summary": "#EBR_News Dec 30, 2026 Dubai-based ROX Capital Group is planning a US$425 million investment over five years to deploy battery energy storage systems for businesses in Ethiopia and Uganda, offering an alternative to diesel generators during power interruptions. The proposed programme, known as ROX On-demand Storage Enterprise (ROSE), targets 10,625 installations, although the company is […]",
+      "url": "https://ethiopianbusinessreview.net/rox-capital-plans-us425-million-battery-storage-expansion-in-ethiopia-and-uganda/",
+      "publishedAt": "2026-12-30T12:19:59.000Z",
+      "language": "en",
+      "countryCodes": [
+        "ET"
+      ]
+    },
+    {
+      "id": "src.premiumtimes_ng:1kwrsf4",
+      "sourceId": "src.premiumtimes_ng",
+      "title": "‘I can’t see the runway’ – pilot’s last words before Owerri crash",
+      "summary": "The aviation minister recounts the aircraft’s final communication with air traffic controllers and the events preceding the fatal accident\nThe post ‘I can’t see the runway’ – pilot’s last words before Owerri crash appeared first on Premium Times Nigeria.",
+      "url": "https://www.premiumtimesng.com/business/business-news/935752-i-cant-see-the-runway-pilots-last-words-before-owerri-crash.html",
+      "publishedAt": "2026-12-30T12:17:49.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.biznews_za:124ijee",
+      "sourceId": "src.biznews_za",
+      "title": "Best of 2026 | Willem Els on terror, drugs and the gaps criminals exploit in SA",
+      "summary": "",
+      "url": "https://www.biznews.com/interviews/best-of-2026-willem-els",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.ghanabusinessnews_gh:17bpdjc",
+      "sourceId": "src.ghanabusinessnews_gh",
+      "title": "President announces increase in National Service allowance",
+      "summary": "President John Dramani Mahama has announced an increase in the National Service Scheme (NSS) personnel allowance from GH₵700 to GH₵1,200.  \nThe post President announces increase in National Service allowance   appeared first on Ghana Business News.",
+      "url": "https://www.ghanabusinessnews.com/2026/12/30/president-announces-increase-in-national-service-allowance/",
+      "publishedAt": "2026-12-30T11:59:35.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.ghanabusinessnews_gh:3coku3",
+      "sourceId": "src.ghanabusinessnews_gh",
+      "title": "F-Line Housing Project: SSNIT’s conflicting figures raise fresh questions about a GH¢61.7m investment",
+      "summary": "The Social Security and National Insurance Trust (SSNIT) has offered fresh information about its troubled F-Line Housing Project, but rather than resolving concerns about the investment, its latest disclosure has raised an even bigger question: How can a project with 96 completed housing units have 91 sold, 88 still available for sale and another 28 yet to be delivered?\nThe post F-Line Housing Pro",
+      "url": "https://www.ghanabusinessnews.com/2026/12/30/f-line-housing-project-ssnits-conflicting-figures-raise-fresh-questions-about-a-gh%c2%a261-7m-investment/",
+      "publishedAt": "2026-12-30T11:55:02.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.citizen_za:1bixa35",
+      "sourceId": "src.citizen_za",
+      "title": "Municipal managers face criminal charges over unpaid pension contributions",
+      "summary": "This follows the withholding of municipal equitable shares due to failure to pay employees' pension contributions, among other reasons.",
+      "url": "https://www.citizen.co.za/business/municipal-managers-face-criminal-charges-over-unpaid-pension-contributions/",
+      "publishedAt": "2026-12-30T11:48:46.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.ghanabusinessnews_gh:h49eii",
+      "sourceId": "src.ghanabusinessnews_gh",
+      "title": "The SSNIT real estate gamble: Billions of pension funds in bricks, empty towers and unanswered questions",
+      "summary": "This is the concluding part of investigations into SSNIT's property investments, and it reveals worrying vacancies, delayed projects, mounting maintenance concerns and unanswered financial questions.\nThe post The SSNIT real estate gamble: Billions of pension funds in bricks, empty towers and unanswered questions appeared first on Ghana Business News.",
+      "url": "https://www.ghanabusinessnews.com/2026/12/30/the-ssnit-real-estate-gamble-billions-of-pension-funds-in-bricks-empty-towers-and-unanswered-questions/",
+      "publishedAt": "2026-12-30T11:46:51.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.ethiopianbusinessreview_et:ddjxkf",
+      "sourceId": "src.ethiopianbusinessreview_et",
+      "title": "Tax Bill Nearly Triples and Holds Ethio Re Profit Growth to 4.4 Per Cent",
+      "summary": "#EBR_News Dec 30, 2026 Ethiopian Reinsurance (Ethio Re), the country’s only domestic reinsurer, grew its gross written premium by 44.5 per cent to ETB 4.85 billion in the 2025/26 financial year. Profit after tax, however, rose by only 4.4 per cent to ETB 576.1 million after the company’s tax charge nearly tripled. The company presented […]",
+      "url": "https://ethiopianbusinessreview.net/tax-bill-nearly-triples-and-holds-ethio-re-profit-growth-to-4-4-per-cent/",
+      "publishedAt": "2026-12-30T11:36:55.000Z",
+      "language": "en",
+      "countryCodes": [
+        "ET"
+      ]
+    },
+    {
+      "id": "src.ghanabusinessnews_gh:b3v7c6",
+      "sourceId": "src.ghanabusinessnews_gh",
+      "title": "Intergenerational dialogue explores Plaatje’s evidentiary approach",
+      "summary": "Hot on the heels of the collapsed COP 31 in Türkiye, is an intergenerational dialogue in Southern Africa. The event is in the spirit of Black Wednesday and is held as a tribute to Sol Plaatje, one of the region’s most illustrious writers.\nThe post Intergenerational dialogue explores Plaatje’s evidentiary approach appeared first on Ghana Business News.",
+      "url": "https://www.ghanabusinessnews.com/2026/12/30/intergenerational-dialogue-explores-plaatjes-evidentiary-approach/",
+      "publishedAt": "2026-12-30T11:31:54.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.standardmedia_ke:1wgz6t5",
+      "sourceId": "src.standardmedia_ke",
+      "title": "Why Kenya has never rescued a bank but only franchises",
+      "summary": "History is blunt. No bank in this country has gone into receivership and made a comeback as the same institution, stronger than before.",
+      "url": "https://www.standardmedia.co.ke/business/article/2001565120/why-kenya-has-never-rescued-a-bank-but-only-franchises",
+      "publishedAt": "2026-12-30T11:20:00.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.ghanabusinessnews_gh:1x2tweu",
+      "sourceId": "src.ghanabusinessnews_gh",
+      "title": "Permagardens give hope to hungry children in Kenyan village",
+      "summary": "Afternoons in Zinzi village, in Kenya’s Kinango Sub-County, once fell quiet. Beneath mango trees and in the shaded corners of compounds, children under eight lay still. They were not resting after a day of play. They were hungry.\nThe post Permagardens give hope to hungry children in Kenyan village appeared first on Ghana Business News.",
+      "url": "https://www.ghanabusinessnews.com/2026/12/30/permagardens-give-hope-to-hungry-children-in-kenyan-village/",
+      "publishedAt": "2026-12-30T11:16:17.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE",
+        "GH"
+      ]
+    },
+    {
+      "id": "src.nairametrics_ng:fmb98v",
+      "sourceId": "src.nairametrics_ng",
+      "title": "KFC owners to take control of Chicken Republic as private equity investors exit",
+      "summary": "Yum! Brands, the American restaurant company behind KFC, has agreed to acquire an indirect controlling interest in Food Concepts Plc, the Nigerian operator of Chicken Republic, in a transaction that will bring an end to the involvement of two private equity investors that helped finance the company's expansion.\nThe post KFC owners to take control of Chicken Republic as private equity investors exi",
+      "url": "https://nairametrics.com/2026/12/30/kfc-owners-to-take-control-of-chicken-republic-as-private-equity-investors-exit/",
+      "publishedAt": "2026-12-30T11:04:19.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.nairametrics_ng:1xm0ue0",
+      "sourceId": "src.nairametrics_ng",
+      "title": "MEXC Launches Post-Quantum Security Initiative, Targets Q1 2027 for First Phase of Cold Wallet Migration",
+      "summary": "MEXC, a pioneer in 0-fee digital asset trading, today launched its Post-Quantum Security Initiative to prepare its wallet infrastructure for potential long-term risks posed by advances in quantum computing. Backed by a dedicated Post-Quantum Security Task Force and earmarked funding, the initiative builds on a completed quantum risk assessment of MEXC’s cold wallets, with the […]\nThe post MEXC Lau",
+      "url": "https://nairametrics.com/2026/12/30/mexc-launches-post-quantum-security-initiative-targets-q1-2027-for-first-phase-of-cold-wallet-migration/",
+      "publishedAt": "2026-12-30T10:58:16.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.citizen_za:gc1dk8",
+      "sourceId": "src.citizen_za",
+      "title": "Here are safety tips for e-hailing passengers and drivers this New Year’s Eve",
+      "summary": "'Safety is a shared responsibility, and it starts before a trip begins.'",
+      "url": "https://www.citizen.co.za/business/here-are-safety-tips-for-e-hailing-passengers-and-drivers-this-new-years-eve/",
+      "publishedAt": "2026-12-30T10:51:00.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.nairametrics_ng:s2onqm",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Where Stories Come to Life: Ruth Kadiri Equips Her New Office with TCL’s Flagship 98-Inch C7L SQD-Mini LED TV",
+      "summary": "Award-winning Nollywood filmmaker, actress, and producer Ruth Kadiri has equipped her newly opened production headquarters, the Ruth Kadiri247 office in Lekki, with a flagship 98-inch TCL C7L SQD-Mini LED TV. As part of her collaboration with TCL Electronics, Kadiri visited the SIMS Digital Centre at 15 Akin Adesola Street, Victoria Island, Lagos, where the in-store […]\nThe post Where Stories Come",
+      "url": "https://nairametrics.com/2026/12/30/where-stories-come-to-life-ruth-kadiri-equips-her-new-office-with-tcls-flagship-98-inch-c7l-sqd-mini-led-tv/",
+      "publishedAt": "2026-12-30T10:42:15.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.moneyweb_za:1kbjrm9",
+      "sourceId": "src.moneyweb_za",
+      "title": "SA needs another R12.8bn for student funding",
+      "summary": "In addition to the R52.6bn already allocated for 2027 – minister.",
+      "url": "https://www.moneyweb.co.za/news/south-africa/sa-needs-another-r12-8bn-for-student-funding/",
+      "publishedAt": "2026-12-30T10:37:19.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.businesstoday_ke:ylak2n",
+      "sourceId": "src.businesstoday_ke",
+      "title": "Meta AI Chief Alexandr Wang Apologises After Leaked Audio Predicts Humans Will Be Outperformed by AI",
+      "summary": "Meta’s chief artificial intelligence officer, Alexandr Wang, has apologised after a leaked recording captured him predicting that artificial intelligence would eventually outperform humans in making money and building businesses. The 29-year-old technology executive also faced criticism over derogatory and ableist language he used to describe humanity during a private gathering of Silicon Valley s",
+      "url": "https://businesstoday.co.ke/meta-ai-chief-alexandr-wang-apologises-after-leaked-audio-predicts-humans-will-be-outperformed-by-ai/",
+      "publishedAt": "2026-12-30T10:25:19.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.businesstoday_ke:1kfxlbg",
+      "sourceId": "src.businesstoday_ke",
+      "title": "CeCe Winans’ Son Steps Down as Nashville Life Church Pastor Over ‘Personal Failures’",
+      "summary": "Alvin Love III, the son of Grammy-winning American gospel singer CeCe Winans, has resigned as lead pastor of Nashville Life Church following what his father described as unspecified “personal failures”. The 41-year-old’s departure was announced to the congregation on Sunday, December 27, by his father, Alvin Love II, who is returning to lead the Nashville-based […]",
+      "url": "https://businesstoday.co.ke/cece-winans-son-steps-down-as-nashville-life-church-pastor-over-personal-failures/",
+      "publishedAt": "2026-12-30T10:08:15.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.myjoyonline_gh:s6vnc2",
+      "sourceId": "src.myjoyonline_gh",
+      "title": "CADEG calls for expansion of mass transit and safer urban transport systems to tackle congestion",
+      "summary": "The President of the Chamber of Automobile Dealership Ghana (CADEG), Obrempong Nana Adu Bonsu Agyekum Prempeh, has urged Ghana to expand urban mass transit systems and develop safer walking and cycling routes",
+      "url": "https://www.myjoyonline.com/cadeg-calls-for-expansion-of-mass-transit-and-safer-urban-transport-systems-to-tackle-congestion/",
+      "publishedAt": "2026-12-30T10:02:31.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.myjoyonline_gh:19w5kvh",
+      "sourceId": "src.myjoyonline_gh",
+      "title": "NPA’s fuel price floor cuts must translate into pump relief – Oil and Gas Expert",
+      "summary": "Oil and gas logistics and supply chain management expert, James Agbesi Kudozia, has urged Oil Marketing Companies (OMCs) to fully reflect reductions in the National Petroleum Authority's (NPA) minimum fuel price thresholds in their pump prices.",
+      "url": "https://www.myjoyonline.com/npas-fuel-price-floor-cuts-must-translate-into-pump-relief-oil-and-gas-expert/",
+      "publishedAt": "2026-12-30T10:01:54.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.biznews_za:9r1w3u",
+      "sourceId": "src.biznews_za",
+      "title": "Best of 2026 | The FT lunches with Errol Musk: “I’m Elon’s father, not his pal”",
+      "summary": "",
+      "url": "https://www.biznews.com/leadership/best-of-2026-the-ft-lunches-with-errol-musk",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.nairametrics_ng:1u1yisy",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Police launch manhunt for Seyi Vibez over fatal Lagos concert, arrest organiser",
+      "summary": "The Lagos State Police Command has launched a manhunt for Nigerian singer Seyi Vibez following a fatal disturbance at his concert in Lagos that left three people dead and five others injured.\nThe post Police launch manhunt for Seyi Vibez over fatal Lagos concert, arrest organiser appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/police-launch-manhunt-for-seyi-vibez-over-fatal-lagos-concert-arrest-organiser/",
+      "publishedAt": "2026-12-30T09:56:24.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.myjoyonline_gh:1tj831q",
+      "sourceId": "src.myjoyonline_gh",
+      "title": "Rubber Processors Association of Ghana disputes claims of no ready market for local rubber",
+      "summary": "The Rubber Processors Association of Ghana (RUPAG) has disputed claims by rubber traders that domestic processors are failing to provide a ready market for locally produced rubber, insisting that the industry has sufficient capacity to absorb the country's entire output.\n\nThe Association says Ghana's installed rubber processing capacity of 201,840 dry metric tonnes exceeds the estimated national p",
+      "url": "https://www.myjoyonline.com/rubber-processors-association-of-ghana-disputes-claims-of-no-ready-market-for-local-rubber/",
+      "publishedAt": "2026-12-30T09:55:15.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.citizen_za:wp7c9l",
+      "sourceId": "src.citizen_za",
+      "title": "Reserve Bank confiscates R14.4m from bank accounts",
+      "summary": "Over suspected exchange control violations.",
+      "url": "https://www.citizen.co.za/business/reserve-bank-confiscates-r14-4m-from-bank-accounts/",
+      "publishedAt": "2026-12-30T09:39:47.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.nairametrics_ng:11t99yi",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Seyi Vibez faces backlash as fans allege deaths, poor organisation at Lagos concert",
+      "summary": "Nigerian singer Seyi Vibez has faced criticism following complaints about the organisation of his Lagos concert, with attendees alleging poor crowd management, security lapses and the singer's failure to appear for his scheduled performance.\nThe post Seyi Vibez faces backlash as fans allege deaths, poor organisation at Lagos concert appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/seyi-vibez-faces-backlash-as-fans-allege-deaths-poor-organisation-at-lagos-concert/",
+      "publishedAt": "2026-12-30T09:39:33.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.ethiopianbusinessreview_et:13wi08j",
+      "sourceId": "src.ethiopianbusinessreview_et",
+      "title": "Nyala Insurance Reports 1.1 Billion Birr Pre-Tax Profit for 2025/26",
+      "summary": "#EBR_News Dec 30, 2026 Nyala Insurance S.C. posted a profit before tax of 1.11 billion Birr for the financial year ended 30 June 2026, up 38.8 percent from 800.5 million Birr a year earlier. The result came despite almost flat premium growth, with higher insurance revenue and investment returns driving earnings. The company presented its […]",
+      "url": "https://ethiopianbusinessreview.net/nyala-insurance-reports-1-1-billion-birr-pre-tax-profit-for-2025-26/",
+      "publishedAt": "2026-12-30T09:36:51.000Z",
+      "language": "en",
+      "countryCodes": [
+        "ET"
+      ]
+    },
+    {
+      "id": "src.capitalethiopia_et:4rspfp",
+      "sourceId": "src.capitalethiopia_et",
+      "title": "Mekelle to Host Trade Fair as Regional Commerce Seeks Recovery",
+      "summary": "The Tigray and Oromia Chambers of Commerce and Sectorial Associations are organizing a trade exhibition in Mekelle to revive commercial relations disrupted by the northern Ethiopia war, as businesses in Tigray continue to face mounting debt and difficulties recovering from the conflict. More than 250 traders are expected to participate in the exhibition and bazaar, […]",
+      "url": "https://capitalethiopia.com/2026/12/30/mekelle-to-host-trade-fair-as-regional-commerce-seeks-recovery/",
+      "publishedAt": "2026-12-30T09:36:13.000Z",
+      "language": "en",
+      "countryCodes": [
+        "ET"
+      ]
+    },
+    {
+      "id": "src.nairametrics_ng:jkqte3",
+      "sourceId": "src.nairametrics_ng",
+      "title": "CBN steps up liquidity mop-up with N1.66 trillion OMO allotment at year-end auction",
+      "summary": "The Central Bank of Nigeria (CBN) intensified its year-end liquidity management operations, allotting N1.66 trillion in Open Market Operations (OMO) bills at its December 29, 2026, final OMO auction, as investor demand for fixed-income securities remains strong.\nThe post CBN steps up liquidity mop-up with N1.66 trillion OMO allotment at year-end auction appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/cbn-steps-up-liquidity-mop-up-with-n1-66-trillion-omo-allotment-at-year-end-auction/",
+      "publishedAt": "2026-12-30T09:35:17.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.capitalethiopia_et:1lzk3sp",
+      "sourceId": "src.capitalethiopia_et",
+      "title": "Ethiopia rejects Arab League resolution, denies attacks against Sudan",
+      "summary": "Ethiopia has strongly rejected a resolution adopted by the Council of the League of Arab States accusing it of carrying out attacks against Sudan, describing the allegations as baseless and warning that the decision could further heighten tensions and undermine regional peace and security. In a press statement issued on December 30, 2026, Ethiopia’s Ministry […]",
+      "url": "https://capitalethiopia.com/2026/12/30/ethiopia-rejects-arab-league-resolution-denies-attacks-against-sudan/",
+      "publishedAt": "2026-12-30T09:29:13.000Z",
+      "language": "en",
+      "countryCodes": [
+        "ET"
+      ]
+    },
+    {
+      "id": "src.myjoyonline_gh:10npf41",
+      "sourceId": "src.myjoyonline_gh",
+      "title": "Price of petrol projected to drop by 3.58 % and diesel by 4.78 % from January 1 – COMAC",
+      "summary": "Prices of petroleum products are expected to fall significantly at the pumps from January 1, 2027, offering some relief to motorists and businesses.",
+      "url": "https://www.myjoyonline.com/price-of-petrol-projected-to-drop-by-3-58-and-diesel-by-4-78-from-january-1-comac/",
+      "publishedAt": "2026-12-30T09:27:29.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.citizen_za:2x80kv",
+      "sourceId": "src.citizen_za",
+      "title": "What to expect from Joburg in 2027",
+      "summary": "There's a lot, yet at the same time not enough.",
+      "url": "https://www.citizen.co.za/business/what-to-expect-from-joburg-in-2027/",
+      "publishedAt": "2026-12-30T09:25:38.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.nairametrics_ng:kwjxjb",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Owerri crash: XEJet first officer dies, bringing death toll to five",
+      "summary": "First Officer Benita Ndoms, the sole survivor of the XEJet aircraft crash near Owerri, Imo State, has died, bringing the death toll from the incident to five.\nThe post Owerri crash: XEJet first officer dies, bringing death toll to five appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/owerri-crash-xejet-first-officer-dies-bringing-death-toll-to-five/",
+      "publishedAt": "2026-12-30T09:14:23.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.ghanabusinessnews_gh:18ck9dp",
+      "sourceId": "src.ghanabusinessnews_gh",
+      "title": "I want my money in my hand",
+      "summary": "Ghana’s banking cyberattacks leave traders torn between official assurances and the comfort of cash\nThe post I want my money in my hand appeared first on Ghana Business News.",
+      "url": "https://www.ghanabusinessnews.com/2026/12/30/i-want-my-money-in-my-hand/",
+      "publishedAt": "2026-12-30T09:11:49.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.ghanabusinessnews_gh:js2bad",
+      "sourceId": "src.ghanabusinessnews_gh",
+      "title": "Peace Council seeks AI tool to curb hate speech",
+      "summary": "The National Peace Council (NPC) is engaging a United States university to develop an artificial intelligence (AI) system to monitor hate speech ahead of the 2028 elections. \nThe post Peace Council seeks AI tool to curb hate speech  appeared first on Ghana Business News.",
+      "url": "https://www.ghanabusinessnews.com/2026/12/30/peace-council-seeks-ai-tool-to-curb-hate-speech/",
+      "publishedAt": "2026-12-30T09:05:48.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.nairametrics_ng:1gpxw9r",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Governor Mutfwang signs N751.17 billion 2027 budget into law",
+      "summary": "Plateau State Governor, Caleb Manasseh Mutfwang, Esq., has signed the state’s 2027 Appropriation Bill, worth N751,171,395,912.00, into law.\nThe post Governor Mutfwang signs N751.17 billion 2027 budget into law appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/governor-mutfwang-signs-n751-17-billion-2027-budget-into-law/",
+      "publishedAt": "2026-12-30T09:04:48.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.nairametrics_ng:7jn79l",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Peter Obi: Nigerians donating to movement amid Fidelity Bank account row",
+      "summary": "Former Anambra State Governor and presidential candidate of the Nigeria Democratic Congress (NDC), Peter Obi, says Nigerians have begun making voluntary financial contributions to support his political movement following the controversy surrounding his Fidelity Bank account.\nThe post Peter Obi: Nigerians donating to movement amid Fidelity Bank account row appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/peter-obi-nigerians-donating-to-movement-amid-fidelity-bank-account-row/",
+      "publishedAt": "2026-12-30T08:52:45.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.ghanabusinessnews_gh:qtklej",
+      "sourceId": "src.ghanabusinessnews_gh",
+      "title": "Ghana Health Service uncovers over 700 NCD cases",
+      "summary": "The Ghana Health Service (GHS) has detected more than 700 previously undiagnosed cases of non-communicable diseases (NCDs) through community screening under the Free Primary Healthcare (FPH) initiative. \nThe post Ghana Health Service uncovers over 700 NCD cases appeared first on Ghana Business News.",
+      "url": "https://www.ghanabusinessnews.com/2026/12/30/ghana-health-service-uncovers-over-700-ncd-cases/",
+      "publishedAt": "2026-12-30T08:51:44.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.premiumtimes_ng:qnde5q",
+      "sourceId": "src.premiumtimes_ng",
+      "title": "Only survivor of Imo aircraft crash is dead – Minister",
+      "summary": "Minister of Aviation and Aerospace, Festus Keyamo, revealed this on Wednesday.\nThe post Only survivor of Imo aircraft crash is dead – Minister appeared first on Premium Times Nigeria.",
+      "url": "https://www.premiumtimesng.com/business/business-news/935674-only-survivor-of-imo-aircraft-crash-is-dead-minister.html",
+      "publishedAt": "2026-12-30T08:49:49.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.businesstoday_ke:60fllc",
+      "sourceId": "src.businesstoday_ke",
+      "title": "Co-op Holdings Set for Ksh11B Windfall as Co-operative Bank Profits Soar",
+      "summary": "Kenya’s cooperative movement could be in line for one of its largest dividend windfalls after Co-operative Bank raised its interim dividend to Ksh 1.50 per share, setting the stage for billions of shillings in earnings for its biggest shareholder. Co-op Holdings Co-operative Society, which controls 64.56 per cent of the lender, stands to earn approximately […]",
+      "url": "https://businesstoday.co.ke/co-op-holdings-eyes-sh11-billion-windfall/",
+      "publishedAt": "2026-12-30T08:49:13.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.nairametrics_ng:11vkj70",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Zedcrest Receives GCR Rating Upgrade, Reflecting Strengthened Financial Position",
+      "summary": "Growth in financial services is not measured by scale alone. It is also measured by what a business can support as it grows: the capital it can deploy, the clients it can serve, the obligations it can meet and the capacity it has to pursue new opportunities without compromising its financial foundations. For Zedcrest, the […]\nThe post Zedcrest Receives GCR Rating Upgrade, Reflecting Strengthened F",
+      "url": "https://nairametrics.com/2026/12/30/zedcrest-receives-gcr-rating-upgrade-reflecting-strengthened-financial-position/",
+      "publishedAt": "2026-12-30T08:43:36.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.capitalethiopia_et:13v285z",
+      "sourceId": "src.capitalethiopia_et",
+      "title": "Why Lana Nusseibeh’s UN Bid Matters to Africa",
+      "summary": "For more than eight decades, the United Nations has never been led by a woman. As the search for António Guterres’s successor continues, that possibility deserves attention. Yet for Africa, the more consequential question concerns the direction of an institution whose decisions have enormous implications for the continent, even as African demands for greater representation […]",
+      "url": "https://capitalethiopia.com/2026/12/30/why-lana-nusseibehs-un-bid-matters-to-africa/",
+      "publishedAt": "2026-12-30T08:40:35.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.businesstoday_ke:1espweg",
+      "sourceId": "src.businesstoday_ke",
+      "title": "Montreal-Based Lecturer-Cum-Author to Establish a Creative Writing School in Kenya",
+      "summary": "When Binyavanga Wainaina began the legendary ‘Kwani?’ at the start of 2002, the first business associate he met and made was (now) Prof Mikhail Iossel, then based in Union College in New York, and who would not only help ‘Binya’ get into creative writing programs in America (culminating in Wainaina’s appointment as director of the […]",
+      "url": "https://businesstoday.co.ke/montreal-based-lecturer-cum-author-to-establish-a-creative-writing-school-in-kenya/",
+      "publishedAt": "2026-12-30T08:35:31.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.ghanabusinessnews_gh:eppu8t",
+      "sourceId": "src.ghanabusinessnews_gh",
+      "title": "AU Commission expresses deep concern over US military strikes against Cuba",
+      "summary": "The African Union (AU) Commission has expressed deep concern over the military strikes carried out by the United States against Cuba and the risks that further escalation poses to peace and stability in the Caribbean region. \nThe post AU Commission expresses deep concern over US military strikes against Cuba  appeared first on Ghana Business News.",
+      "url": "https://www.ghanabusinessnews.com/2026/12/30/au-commission-expresses-deep-concern-over-us-military-strikes-against-cuba/",
+      "publishedAt": "2026-12-30T08:34:13.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.ghanabusinessnews_gh:ywuw49",
+      "sourceId": "src.ghanabusinessnews_gh",
+      "title": "NPP supporters urged to ignore false election 2028 predictions",
+      "summary": "An elder of the New Patriotic Party (NPP) in the Bono Region has urged the leadership and the membership of the party to ignore false election prophecies that often characterise December 31 watch night church services.  \nThe post NPP supporters urged to ignore false election 2028 predictions    appeared first on Ghana Business News.",
+      "url": "https://www.ghanabusinessnews.com/2026/12/30/npp-supporters-urged-to-ignore-false-election-2028-predictions/",
+      "publishedAt": "2026-12-30T08:28:24.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.capitalfm_ke:5kw0qf",
+      "sourceId": "src.capitalfm_ke",
+      "title": "Kenya to begin making vehicle fuel from sugarcane in 2027, Ruto says",
+      "summary": "NAIROBI, Kenya Dec 30 – President William Ruto has announced that Kenya will begin blending ethanol produced from sugarcane into fuel from April 2027. Ruto said the government had developed…",
+      "url": "https://capitalfm.africa/kenya-to-begin-making-vehicle-fuel-from-sugarcane-in-2027-ruto-says/?utm_source=rss&utm_medium=feed&utm_campaign=feed-business",
+      "publishedAt": "2026-12-30T08:18:48.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.capitalfm_ke:1m1su44",
+      "sourceId": "src.capitalfm_ke",
+      "title": "Co-op Holdings dividend income projected to top Sh11bn as bank profits rise",
+      "summary": "NAIROBI,Kenya,Dec 30 – Co-op Holdings Co-operative Society is projected to receive more than Sh11 billion in dividend income from its 64.5 percent stake in the Co-operative Bank of Kenya following…",
+      "url": "https://capitalfm.africa/co-op-holdings-dividend-income-projected-to-top-sh11bn-as-bank-profits-rise/?utm_source=rss&utm_medium=feed&utm_campaign=feed-business",
+      "publishedAt": "2026-12-30T08:14:26.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.biznakenya_ke:1g81z6q",
+      "sourceId": "src.biznakenya_ke",
+      "title": "CA opens applications for 2027 student attachment programme",
+      "summary": "The Communications Authority of Kenya (CA) has invited university students to apply for its 2027 student attachment programme, offering opportunities in 17 departments. The regulator announced the vacancies in a notice published on Wednesday, December 30, targeting students seeking practical workplace experience and an opportunity to develop professional skills in the communications industry. The ",
+      "url": "https://biznakenya.com/ca-opens-applications-for-2027-student-attachment/",
+      "publishedAt": "2026-12-30T07:57:03.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.nairametrics_ng:9u3e3v",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Nigeria’s N69.38 trillion 2027 budget faces credibility test over revenue, debt — Economists",
+      "summary": "Economists and public finance experts have raised concerns about the credibility and implementation of Nigeria’s proposed N69.38 trillion 2027 budget, warning that revenue shortfalls, rising debt obligations and overlapping budget cycles could undermine its economic objectives.\nThe post Nigeria’s N69.38 trillion 2027 budget faces credibility test over revenue, debt — Economists appeared first on N",
+      "url": "https://nairametrics.com/2026/12/30/nigerias-n69-38-trillion-2027-budget-faces-credibility-test-over-revenue-debt-economists/",
+      "publishedAt": "2026-12-30T07:51:42.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.ethiopianbusinessreview_et:1ajkpb2",
+      "sourceId": "src.ethiopianbusinessreview_et",
+      "title": "Ethiopia Ranks 133rd in Global Innovation Index as Gap with Africa’s Leaders Stays Wide",
+      "summary": "#EBR_News Dec 30, 2026 Ethiopia ranks 133rd of 139 economies in the Global Innovation Index (GII) 2026 and 29th of 35 in Africa, exposing the distance the country must cover to turn its digital ambitions into new products, competitive firms and jobs. The index, published by the World Intellectual Property Organisation (WIPO), shows progress in […]",
+      "url": "https://ethiopianbusinessreview.net/ethiopia-ranks-133rd-in-global-innovation-index-as-gap-with-africas-leaders-stays-wide/",
+      "publishedAt": "2026-12-30T07:43:03.000Z",
+      "language": "en",
+      "countryCodes": [
+        "ET"
+      ]
+    },
+    {
+      "id": "src.biznakenya_ke:3fmf06",
+      "sourceId": "src.biznakenya_ke",
+      "title": "Kenya Prisons announces nationwide recruitment of constables: How to apply",
+      "summary": "The Kenya Prisons Service has opened applications for the recruitment of prison constables in a nationwide exercise targeting Kenyans seeking to join the correctional service. In a recruitment announcement issued on December 29, 2026, the service said the exercise will take place on January 20, 2027, at 434 designated centres spread across all 47 counties. […]\nKenya Prisons announces nationwide re",
+      "url": "https://biznakenya.com/kenya-prisons-announces-nationwide-recruitment/",
+      "publishedAt": "2026-12-30T07:31:24.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.premiumtimes_ng:stplk4",
+      "sourceId": "src.premiumtimes_ng",
+      "title": "XEJet suspends scheduled flights after fatal Owerri aircraft crash",
+      "summary": "The airline says the suspension will allow it to review its operations, systems and procedures following the fatal accident involving one of its aircraft.\nThe post XEJet suspends scheduled flights after fatal Owerri aircraft crash appeared first on Premium Times Nigeria.",
+      "url": "https://www.premiumtimesng.com/business/business-news/935638-xejet-suspends-scheduled-flights-after-fatal-owerri-aircraft-crash.html",
+      "publishedAt": "2026-12-30T07:30:44.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.premiumtimes_ng:ewnqlq",
+      "sourceId": "src.premiumtimes_ng",
+      "title": "Red Cross supported search, recovery operations after Owerri plane crash – Official",
+      "summary": "The organisation says its emergency first aid team helped locate and recover the last victim and supported evacuation operations following the fatal XEJet aircraft crash.\nThe post Red Cross supported search, recovery operations after Owerri plane crash – Official appeared first on Premium Times Nigeria.",
+      "url": "https://www.premiumtimesng.com/business/business-news/935636-red-cross-supported-search-recovery-operations-after-owerri-plane-crash-official.html",
+      "publishedAt": "2026-12-30T07:26:03.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.ethiopianbusinessreview_et:ay34bf",
+      "sourceId": "src.ethiopianbusinessreview_et",
+      "title": "Three in Four Bikat Apprentices in Work as Ethiopia Targets 160,000 Youth",
+      "summary": "#EBR_News Dec 30, 2026 Ethiopia’s Bikat Youth Apprenticeship Project is set to expand to 13 more cities, bringing its planned coverage to 40 within two years, according to the Ministry of Labour and Skills. The move builds on strong results, with about three in four apprentices employed three months after completing the programme. The stakes […]",
+      "url": "https://ethiopianbusinessreview.net/three-in-four-bikat-apprentices-in-work-as-ethiopia-targets-160000-youth/",
+      "publishedAt": "2026-12-30T07:13:46.000Z",
+      "language": "en",
+      "countryCodes": [
+        "ET"
+      ]
+    },
+    {
+      "id": "src.businesstoday_ke:1nduveq",
+      "sourceId": "src.businesstoday_ke",
+      "title": "WhatsApp Chat Helps Journalist Win Payment Case Against NMG",
+      "summary": "Journalist Allan Buluku has secured a decisive victory against his former employer, Nation Media Group (NMG), after the court ordered the company to honour agreed payment rates for articles it had commissioned and published. In a judgment delivered on 24th December, Ms Naomi Muliro, an adjudicator at the Milimani Small Claims Court in Nairobi, found […]",
+      "url": "https://businesstoday.co.ke/whatsapp-chat-helps-journalist-win-payment-case-against-nmg/",
+      "publishedAt": "2026-12-30T07:12:36.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.moneyweb_za:92kp6s",
+      "sourceId": "src.moneyweb_za",
+      "title": "Reserve Bank confiscates R14.4m from bank accounts",
+      "summary": "Over suspected exchange control violations.",
+      "url": "https://www.moneyweb.co.za/news/companies-and-deals/reserve-bank-confiscates-r14-4m-from-bank-accounts/",
+      "publishedAt": "2026-12-30T07:03:39.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.capitalethiopia_et:1tcbf7f",
+      "sourceId": "src.capitalethiopia_et",
+      "title": "Afreximbank backs Africa’s creative economy with record $1.02 billion pipeline",
+      "summary": "The African Export-Import Bank (Afreximbank) announced on December 28 that its Creative Africa Nexus Weekend (CANEX WKND) 2026 facilitated a record $1.02 billion in signed and facilitated trade and investment deals, signaling rising institutional appetite for Africa’s creative and cultural industries. Staged in Lagos from November 5 to 8, 2026, the four-day gathering drew more […]",
+      "url": "https://capitalethiopia.com/2026/12/30/afreximbank-backs-africas-creative-economy-with-record-1-02-billion-pipeline/",
+      "publishedAt": "2026-12-30T07:03:00.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.businesstoday_ke:x37hd9",
+      "sourceId": "src.businesstoday_ke",
+      "title": "Britam Expands Financial Services Across Seven African Markets in 2026",
+      "summary": "Britam Holdings has expanded its insurance, investment and financial inclusion services across seven African markets in 2026, introducing new products targeting households, small businesses and communities while strengthening its technology-driven operations. The Nairobi Securities Exchange-listed financial services group said its activities during the year focused on improving access to insurance",
+      "url": "https://businesstoday.co.ke/161969-2britam-expands-financial-services-across-seven-african-markets-in-2026/",
+      "publishedAt": "2026-12-30T06:44:36.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.nairametrics_ng:7nnwe",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Nigeria supplies 182.5 million barrels of crude to local refineries in 2026 – NUPRC",
+      "summary": "Nigeria supplied 182.5 million barrels of crude oil to domestic refineries in 2026, with the Dangote Refinery accounting for 98% of the deliveries, according to the Nigerian Upstream Petroleum Regulatory Commission (NUPRC).\nThe post Nigeria supplies 182.5 million barrels of crude to local refineries in 2026 – NUPRC appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/nigeria-supplies-182-5-million-barrels-of-crude-to-local-refineries-in-2026-nuprc/",
+      "publishedAt": "2026-12-30T06:40:18.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.nairametrics_ng:1wns2gs",
+      "sourceId": "src.nairametrics_ng",
+      "title": "XEJet suspends scheduled flights after withdrawing ERJ-145, CRJ-200 fleet",
+      "summary": "XEJet has suspended all scheduled flights from December 30 after withdrawing its Embraer ERJ-145 and Bombardier CRJ-200 aircraft from service following the fatal crash of one of its aircraft near Owerri, Imo State.\nThe post XEJet suspends scheduled flights after withdrawing ERJ-145, CRJ-200 fleet appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/xejet-suspends-scheduled-flights-after-withdrawing-erj-145-crj-200-fleet/",
+      "publishedAt": "2026-12-30T06:33:58.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.myjoyonline_gh:11fry40",
+      "sourceId": "src.myjoyonline_gh",
+      "title": "National Service Poultry Farm sells 25,000 chickens this Christmas; Mahama directs Exim Bank to support expansion",
+      "summary": "The National Service Poultry Farm has sold 25,000 chickens on the market this Christmas, President John Mahama has disclosed, announcing that he has directed Ghana Exim Bank to support the Authority to expand its poultry farm. Speaking at the graduation ceremony of the first cohort of National Service personnel who underwent military training at the […]",
+      "url": "https://www.myjoyonline.com/national-service-poultry-farm-sells-25000-chickens-this-christmas-mahama-directs-exim-bank-to-support-expansion/",
+      "publishedAt": "2026-12-30T06:32:09.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.standardmedia_ke:1y1ozh7",
+      "sourceId": "src.standardmedia_ke",
+      "title": "Rising levies, weak star ratings put Kenya's tourism edge at risk",
+      "summary": "Charges including the tourism levy, the Mara levy, park fees and mandatory local insurance policies for visitors are pricing out budget-conscious guests.",
+      "url": "https://www.standardmedia.co.ke/business/article/2001565097/rising-levies-weak-star-ratings-put-kenya-s-tourism-edge-at-risk",
+      "publishedAt": "2026-12-30T06:31:25.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.nairametrics_ng:c4qx6q",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Naira hits three-week high of N1,390/$ as late-December rally holds",
+      "summary": "The naira appreciated by 0.47% to close at N1,390 per dollar at the Nigerian Foreign Exchange Market (NFEM) on Tuesday, December 29, 2026, recovering N6.50 from the previous trading session’s rate of N1,396.50/$.\nThe post Naira hits three-week high of N1,390/$ as late-December rally holds appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/naira-hits-three-week-high-of-n1390-as-late-december-rally-holds/",
+      "publishedAt": "2026-12-30T06:26:22.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.nairametrics_ng:qg4yx7",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Benue Governor Alia signs N720.3 billion 2027 budget, allocates 52% to capital projects",
+      "summary": "Benue State Governor, Hyacinth Alia, has signed the N720.29 billion 2027 Appropriation Bill into law, with capital expenditure accounting for 52% of the total budget.\nThe post Benue Governor Alia signs N720.3 billion 2027 budget, allocates 52% to capital projects appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/benue-governor-alia-signs-n720-3-billion-2027-budget-allocates-52-to-capital-projects/",
+      "publishedAt": "2026-12-30T06:18:10.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.nairametrics_ng:ptrzxg",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Google suffers security breach as hacker steals Gemini AI code amid rising cyberattacks",
+      "summary": "Google has disclosed that a hacker stole copies of software code from two of its artificial intelligence (AI) models, Gemini 4 Hydrogen and Gemini 4 Carbon, after exploiting a vulnerability involving an employee credential to access a cloud testing environment.\nThe post Google suffers security breach as hacker steals Gemini AI code amid rising cyberattacks appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/google-suffers-security-breach-as-hacker-steals-gemini-ai-code-amid-rising-cyberattacks/",
+      "publishedAt": "2026-12-30T06:12:29.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.capitalfm_ke:1gsr1e9",
+      "sourceId": "src.capitalfm_ke",
+      "title": "Ruto presides over Sony Sugar farmers’ bonus payments",
+      "summary": "The programme was first rolled out at Nzoia Sugar Factory, where farmers received 195 million shillings, before being extended to Mumias Sugar Company, which disbursed 484-point-five million shillings to more than 21,000 farmers in Novembe",
+      "url": "https://capitalfm.africa/ruto-presides-over-sony-sugar-farmers-bonus-payments/?utm_source=rss&utm_medium=feed&utm_campaign=feed-business",
+      "publishedAt": "2026-12-30T06:10:00.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.nairametrics_ng:141donn",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Ogun Assembly passes N2.086 trillion 2027 budget, adjusts allocations for six agencies",
+      "summary": "The Ogun State House of Assembly has passed the state’s N2.086 trillion 2027 Appropriation Bill, approving adjustments to the recurrent and capital expenditure of government agencies as well as their proposed funding sources.\nThe post Ogun Assembly passes N2.086 trillion 2027 budget, adjusts allocations for six agencies appeared first on Nairametrics.",
+      "url": "https://nairametrics.com/2026/12/30/ogun-assembly-passes-n2-086-trillion-2027-budget-adjusts-allocations-for-six-agencies/",
+      "publishedAt": "2026-12-30T06:05:35.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.nairametrics_ng:1jm1x8s",
+      "sourceId": "src.nairametrics_ng",
+      "title": "Nigerian stocks gain N2.1 trillion in post-Christmas rally as ASI breaks 236,000 points",
+      "summary": "Trading on the Nigerian Exchange Limited (NGX) resumed on Tuesday, December 29, 2026, following the Christmas public holiday break, on a strongly bullish note as investor sentiment across major industry sectors drove a substantial valuation surge in listed equities, expanding total market capitalization by N2.1 trillion in a single trading session.\nThe post Nigerian stocks gain N2.1 trillion in po",
+      "url": "https://nairametrics.com/2026/12/30/nigerian-stocks-gain-n2-1-trillion-in-post-christmas-rally-as-asi-breaks-236000-points/",
+      "publishedAt": "2026-12-30T05:57:35.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.capitalfm_ke:bnt7hs",
+      "sourceId": "src.capitalfm_ke",
+      "title": "CAK launches probe into Kenya’s mobile money market",
+      "summary": "NAIROBI, Kenya, Dec 30 – The Competition Authority of Kenya (CAK) is launching an inquiry into competition in the mobile money and retail payments market, putting the spotlight on transaction…",
+      "url": "https://capitalfm.africa/cak-launches-probe-into-kenyas-mobile-money-market/?utm_source=rss&utm_medium=feed&utm_campaign=feed-business",
+      "publishedAt": "2026-12-30T05:26:47.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.capitalfm_ke:1mk9zpm",
+      "sourceId": "src.capitalfm_ke",
+      "title": "Judiciary seeks five new labour court judges amid employment dispute caseload",
+      "summary": "NAIROBI, Kenya, Dec 30 – The Judiciary is seeking to recruit five judges to the Employment and Labour Relations Court (ELRC), in a move that could strengthen the country’s capacity…",
+      "url": "https://capitalfm.africa/judiciary-seeks-five-new-labour-court-judges-amid-employment-dispute-caseload/?utm_source=rss&utm_medium=feed&utm_campaign=feed-business",
+      "publishedAt": "2026-12-30T05:18:08.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.capitalfm_ke:1cp1mvs",
+      "sourceId": "src.capitalfm_ke",
+      "title": "Banks race to capture Africa’s cross-border digital payments market",
+      "summary": "NAIROBI, Kenya, Dec 30 – Banks and telecommunications companies are stepping up competition to connect digital payment networks across Africa, seeking to capture a growing market for cross-border transactions as…",
+      "url": "https://capitalfm.africa/banks-race-to-capture-africas-cross-border-digital-payments-market/?utm_source=rss&utm_medium=feed&utm_campaign=feed-business",
+      "publishedAt": "2026-12-30T05:11:37.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.premiumtimes_ng:1b40kvm",
+      "sourceId": "src.premiumtimes_ng",
+      "title": "Investors gain N2.10 trillion as stock market extends bullish run",
+      "summary": "On Tuesday, the Nigerian stock market closed positively with 49 gainers and 15 losers.\nThe post Investors gain N2.10 trillion as stock market extends bullish run appeared first on Premium Times Nigeria.",
+      "url": "https://www.premiumtimesng.com/business/business-news/935613-investors-gain-n2-10-trillion-as-stock-market-extends-bullish-run.html",
+      "publishedAt": "2026-12-30T04:33:45.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.standardmedia_ke:1jgsrbd",
+      "sourceId": "src.standardmedia_ke",
+      "title": "Kenyan chocolatiers using local flavours to redefine luxury chocolate",
+      "summary": "She showcased her range of luxury chocolates, combining cocoa with distinctive flavours, including Kenyan coffee.",
+      "url": "https://www.standardmedia.co.ke/business/article/2001565091/kenyan-chocolatiers-using-local-flavours-to-redefine-luxury-chocolate",
+      "publishedAt": "2026-12-30T04:00:00.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.standardmedia_ke:1jsy8ob",
+      "sourceId": "src.standardmedia_ke",
+      "title": "Ways businesses can cash in on the festive season splurge",
+      "summary": "As we enter the festive season, many businesses will not close even on Christmas Day. Traders will operate as normal, as has become the norm in the last couple of years.",
+      "url": "https://www.standardmedia.co.ke/business/article/2001565092/ways-businesses-can-cash-in-on-the-festive-season-splurge",
+      "publishedAt": "2026-12-30T04:00:00.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.norvanreports_gh:497zvu",
+      "sourceId": "src.norvanreports_gh",
+      "title": "Cedi Records Strongest Daily Gain in Four Months as GoldBod Increases Dollar Supply",
+      "summary": "Cedi Records Strongest Daily Gain in Four Months as GoldBod Increases Dollar Supply Ghana’s cedi recorded its strongest daily appreciation against the US dollar in more than four months on Tuesday, December 29, 2026, following a reported increase in dollar sales by the Ghana Gold Board (GoldBod), underscoring the increasingly important role of gold export […]",
+      "url": "https://norvanreports.com/cedi-records-strongest-daily-gain-in-four-months-as-goldbod-increases-dollar-supply/",
+      "publishedAt": "2026-12-30T03:37:26.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.norvanreports_gh:y3nzxt",
+      "sourceId": "src.norvanreports_gh",
+      "title": "Fuel Prices Set to Ease in January as NPA Reduces Diesel Floor to GH¢15.14 and Petrol to GH¢12.24",
+      "summary": "Fuel Prices Set to Ease in January as NPA Reduces Diesel Floor to GH¢15.14 and Petrol to GH¢12.24 Ghana’s National Petroleum Authority (NPA) has reportedly reduced the minimum pricing thresholds for petrol and diesel for the first petroleum pricing window of 2027, creating room for oil marketing companies to lower retail fuel prices and potentially […]",
+      "url": "https://norvanreports.com/fuel-prices-set-to-ease-in-january-as-npa-reduces-diesel-floor-to-gh%c2%a215-14-and-petrol-to-gh%c2%a212-24/",
+      "publishedAt": "2026-12-30T03:29:41.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.norvanreports_gh:10va6aq",
+      "sourceId": "src.norvanreports_gh",
+      "title": "20 Civil Society Organisations Urge Parliament to Drop Contempt Proceedings Against Prof. H. Kwasi Prempeh",
+      "summary": "20 Civil Society Organisations Urge Parliament to Drop Contempt Proceedings Against Prof. H. Kwasi Prempeh Twenty civil society organisations have called on Ghana’s Parliament to discontinue possible contempt proceedings against Professor H. Kwasi Prempeh, Executive Director of the Ghana Centre for Democratic Development (CDD-Ghana), warning that the exercise of parliamentary privilege must not un",
+      "url": "https://norvanreports.com/20-civil-society-organisations-urge-parliament-to-drop-contempt-proceedings-against-prof-h-kwasi-prempeh/",
+      "publishedAt": "2026-12-30T03:22:47.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.norvanreports_gh:1j1kau2",
+      "sourceId": "src.norvanreports_gh",
+      "title": "Government Targets GH¢15.98 billion DDEP Bond Buyback Ahead of February 2027 Maturity",
+      "summary": "Government Targets GH¢15.98 billion DDEP Bond Buyback Ahead of February 2027 Maturity The Government of Ghana is seeking to repurchase up to GH¢15.98 billion in outstanding domestic bonds ahead of their scheduled maturity on February 16, 2027, as part of a broader liability management strategy aimed at reducing near-term debt repayment pressures and restoring confidence […]",
+      "url": "https://norvanreports.com/government-targets-gh%c2%a215-98-billion-ddep-bond-buyback-ahead-of-february-2027-maturity/",
+      "publishedAt": "2026-12-30T03:15:27.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.norvanreports_gh:1bctbs",
+      "sourceId": "src.norvanreports_gh",
+      "title": "SEC Introduces Mandatory Registration for Securities Market Data Providers in Major Regulatory Reform",
+      "summary": "SEC Introduces Mandatory Registration for Securities Market Data Providers in Major Regulatory Reform Ghana’s Securities and Exchange Commission (SEC) has introduced a comprehensive regulatory framework governing the collection, processing, publication and distribution of securities market data, marking a significant development in the country’s efforts to strengthen capital market transparency, i",
+      "url": "https://norvanreports.com/sec-introduces-mandatory-registration-for-securities-market-data-providers-in-major-regulatory-reform/",
+      "publishedAt": "2026-12-30T03:14:29.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.norvanreports_gh:1yv5fqy",
+      "sourceId": "src.norvanreports_gh",
+      "title": "Supreme Court Quashes High Court Ruling in No. 1 Oxford Street Property Dispute",
+      "summary": "Supreme Court Quashes High Court Ruling in No. 1 Oxford Street Property Dispute Ghana’s Supreme Court has overturned a High Court ruling concerning possession of the No. 1 Oxford Street Hotel in Accra, declaring the decision invalid on grounds that the presiding judge lacked the necessary jurisdiction to determine the matter during the legal vacation. […]",
+      "url": "https://norvanreports.com/supreme-court-quashes-high-court-ruling-in-no-1-oxford-street-property-dispute/",
+      "publishedAt": "2026-12-30T03:05:50.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.norvanreports_gh:1vp0l5j",
+      "sourceId": "src.norvanreports_gh",
+      "title": "GSE Trading Volumes Surge 134.81% as Kasapreko and MTN Ghana Dominate GH¢5.41 million Turnover",
+      "summary": "GSE Trading Volumes Surge 134.81% as Kasapreko and MTN Ghana Dominate GH¢5.41 million Turnover Trading activity on the Ghana Stock Exchange (GSE) recorded a substantial increase on Tuesday, December 29, 2026, with nearly two million shares changing hands as investors returned from the Christmas holidays, while gains in selected banking, consumer goods and petroleum stocks […]",
+      "url": "https://norvanreports.com/gse-trading-volumes-surge-134-81-as-kasapreko-and-mtn-ghana-dominate-gh%c2%a25-41-million-turnover/",
+      "publishedAt": "2026-12-30T02:56:03.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.norvanreports_gh:17j1bim",
+      "sourceId": "src.norvanreports_gh",
+      "title": "Who Will Protect Ghana’s Informal Workers in Old Age? A Call for Inclusive Pensions",
+      "summary": "Who Will Protect Ghana’s Informal Workers in Old Age? A Call for Inclusive Pensions Every morning, market traders, street vendors, artisans, domestic workers, transport operators and waste pickers set out to earn a living across Ghana. Their services sustain households, support businesses and keep local economies functioning. Yet, for many of these workers, retirement remains […]",
+      "url": "https://norvanreports.com/who-will-protect-ghanas-informal-workers-in-old-age-a-call-for-inclusive-pensions/",
+      "publishedAt": "2026-12-30T02:50:45.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.norvanreports_gh:brjq5t",
+      "sourceId": "src.norvanreports_gh",
+      "title": "CSA and Registrar of Companies Resolve Cybersecurity Licensing Dispute Following GH¢240,000 Sanction",
+      "summary": "CSA and Registrar of Companies Resolve Cybersecurity Licensing Dispute Following GH¢240,000 Sanction Ghana’s Cyber Security Authority (CSA) and the Office of the Registrar of Companies (ORC) have resolved outstanding regulatory disagreements concerning cybersecurity licensing requirements, following months of uncertainty over compliance obligations, licence fees and associated administrative proce",
+      "url": "https://norvanreports.com/csa-and-registrar-of-companies-resolve-cybersecurity-licensing-dispute-following-gh%c2%a2240000-sanction/",
+      "publishedAt": "2026-12-30T02:45:45.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.norvanreports_gh:bo6w6k",
+      "sourceId": "src.norvanreports_gh",
+      "title": "Fixed Income Market Turnover Surges to 3.58 Billion as DDEP Bonds Dominate Year-End Trading",
+      "summary": "Fixed Income Market Turnover Surges to 3.58 Billion as DDEP Bonds Dominate Year-End Trading Ghana’s fixed income market recorded a substantial increase in trading activity on Tuesday, December 29, 2026, with aggregate reported trading volumes reaching 3.58 billion across 443 transactions, as restructured government bonds and Treasury bills dominated secondary market activity ahead of the […]",
+      "url": "https://norvanreports.com/fixed-income-market-turnover-surges-to-3-58-billion-as-ddep-bonds-dominate-year-end-trading/",
+      "publishedAt": "2026-12-30T02:36:39.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.myjoyonline_gh:182633o",
+      "sourceId": "src.myjoyonline_gh",
+      "title": "Mahama to cut sod for Ghana’s biggest power plant in January 2027 – Finance Minister",
+      "summary": "Ghana’s ambition to expand its electricity generation capacity is moving towards implementation, with the government nearing the selection of a contractor for a 1,450-megawatt thermal power plant in the Central Region. The Finance Minister, Dr Cassiel Ato Forson, says the international competitive tender for the Engineering, Procurement and Construction (EPC) contract is at its concluding […]",
+      "url": "https://www.myjoyonline.com/mahama-to-cut-sod-for-ghanas-biggest-power-plant-in-january-2027-finance-minister/",
+      "publishedAt": "2026-12-30T02:22:00.000Z",
+      "language": "en",
+      "countryCodes": [
+        "GH"
+      ]
+    },
+    {
+      "id": "src.moneyweb_za:7wt33a",
+      "sourceId": "src.moneyweb_za",
+      "title": "Loss of child support grant linked to youth mental decline",
+      "summary": "A study tracking nearly 8 000 adolescents and young adults found depressive symptoms rose sharply around the 18th birthday eligibility threshold.",
+      "url": "https://www.moneyweb.co.za/news/south-africa/loss-of-child-support-grant-linked-to-youth-mental-decline/",
+      "publishedAt": "2026-12-30T02:05:57.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.moneyweb_za:1jmek6k",
+      "sourceId": "src.moneyweb_za",
+      "title": "Gqeberha property market attracts growing interest from semigrants",
+      "summary": "Around 85% of homes sell below R1.65m, while sectional title properties account for more than half of sales this year.",
+      "url": "https://www.moneyweb.co.za/investing/property/gqeberha-property-market-attracts-growing-interest-from-semigrants/",
+      "publishedAt": "2026-12-30T02:05:50.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.moneyweb_za:1pp2kzq",
+      "sourceId": "src.moneyweb_za",
+      "title": "South Africa recycles only one-fifth of its plastic",
+      "summary": "National producer obligations rely on local collection systems, but councils may lack funding, staff, vehicles, sorting facilities and markets.",
+      "url": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/december-south-africa-recycles-only-about-one-fifth-of-its-plastic-waste/",
+      "publishedAt": "2026-12-30T02:03:01.000Z",
+      "language": "en",
+      "countryCodes": [
+        "ZA"
+      ]
+    },
+    {
+      "id": "src.moneyweb_za:1228tn1",
+      "sourceId": "src.moneyweb_za",
+      "title": "Curiosity, concern, relief, anger: Moneyweb’s top stories of 2026",
+      "summary": "Our readers and podcast listeners care deeply about the petrol price, immigrants, medical aid, cars, watching television, shopping, property, tax, finance and investment, naturally – and staying out of jail.",
+      "url": "https://www.moneyweb.co.za/news/south-africa/curiosity-concern-relief-anger-moneywebs-top-stories-of-2026/",
+      "publishedAt": "2026-12-30T02:01:05.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.moneyweb_za:1crafkl",
+      "sourceId": "src.moneyweb_za",
+      "title": "What to expect from Joburg in 2027",
+      "summary": "There’s a lot, yet at the same time not enough.",
+      "url": "https://www.moneyweb.co.za/news/south-africa/december-subbed-what-to-expect-from-joburg-in-2027/",
+      "publishedAt": "2026-12-30T01:01:27.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.moneyweb_za:k7eoyp",
+      "sourceId": "src.moneyweb_za",
+      "title": "World leaders condemn US strikes on Cuba",
+      "summary": "'The United States’ military action against Cuba was carried out in violation of international law,' French President Emmanuel Macron said on social media.",
+      "url": "https://www.moneyweb.co.za/news/international/world-leaders-condemn-us-strikes-on-cuba/",
+      "publishedAt": "2026-12-29T21:55:18.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.myjoyonline_gh:1sh2ycy",
+      "sourceId": "src.myjoyonline_gh",
+      "title": "VR glasses, new Xbox and 116-inch TVs – five gadgets to look out for in 2027",
+      "summary": "From smart glasses to game consoles, 2027 is shaping up to be another bumper year for gadget fans. In January, the Consumer Electronics Show (CES) – the Las Vegas industry event where companies big and small debut their new tech – will once again kick off the year with some exciting showcases. But there’s plenty […]",
+      "url": "https://www.myjoyonline.com/vr-glasses-new-xbox-and-116-inch-tvs-five-gadgets-to-look-out-for-in-2027/",
+      "publishedAt": "2026-12-29T21:09:00.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.businesstoday_ke:9ftqyv",
+      "sourceId": "src.businesstoday_ke",
+      "title": "Cyber Security Risks and Potential Service Disruptions in 2027",
+      "summary": "The increasing use of AI is making cyberattacks more sophisticated, scalable and difficult to detect. Financial services institutions, particularly banks, stockbrokers, fund managers and investment platforms, are likely to become increasingly cautious as they strengthen their cybersecurity infrastructure and tighten operational controls. According to analysts at Ketu Capital, more service interrup",
+      "url": "https://businesstoday.co.ke/cyber-security-risks-and-potential-disruptions/",
+      "publishedAt": "2026-12-29T19:01:17.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.moneyweb_za:xdgrkg",
+      "sourceId": "src.moneyweb_za",
+      "title": "Rand hits record correlation with gold prices",
+      "summary": "Arkevium Capital's Maxence Visseau is cautious about the near-term outlook for both the rand and gold.",
+      "url": "https://www.moneyweb.co.za/news/south-africa/rand-hits-record-correlation-with-gold-prices/",
+      "publishedAt": "2026-12-29T18:27:53.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.businesstoday_ke:1qdbewq",
+      "sourceId": "src.businesstoday_ke",
+      "title": "Kenya Condemns US Attack on Cuba as Trump Threatens Further Military Action",
+      "summary": "Kenya has condemned the United States’ military strike on Cuba, calling for an immediate halt to further attacks as international pressure mounts against President Donald Trump’s administration. Foreign Affairs Principal Secretary Korir Sing’Oei issued the government’s position on Tuesday, December 29, 2026, expressing concern over the military operation in Havana and warning that continued confro",
+      "url": "https://businesstoday.co.ke/kenya-condemns-us-strike-on-cuba/",
+      "publishedAt": "2026-12-29T18:25:19.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.businesstoday_ke:1llrkyj",
+      "sourceId": "src.businesstoday_ke",
+      "title": "Pwani si Kenya? Fugitive MRC Leader Omar Mwamnuadzi Arrested After Years in Hiding",
+      "summary": "The arrest of Mombasa Republican Council (MRC) leader Omar Hamisi Mwamnuadzi has brought renewed attention to a secessionist movement whose activities once raised serious security concerns along the Kenya’s Coast. Mr Mwamnuadzi, who had been wanted by security agencies since 2016, was arrested on December 19, 2026, in Denyenye, Madibwani, Kwale County, alongside five other […]",
+      "url": "https://businesstoday.co.ke/pwani-si-kenya-fugitive-mrc-leader-omar-mwamnuadzi-arrested-after-years-in-hiding/",
+      "publishedAt": "2026-12-29T18:24:57.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.businesstoday_ke:1rz2ikm",
+      "sourceId": "src.businesstoday_ke",
+      "title": "Kenyan Banking Sector: Salient Developments in 2026",
+      "summary": "Kenya’s banking sector has recorded significant developments in 2026, including the drafting of new policies guidelines, big ticket mergers, acquisitions, a bank going into receivership-the first such case in 11 years, fraudulent transactions that involved major players in the financial sector as well as increased episodes of attacks by cyber criminals. For a deep dive, […]",
+      "url": "https://businesstoday.co.ke/kenyan-banking-sector-developments-in-2026/",
+      "publishedAt": "2026-12-29T18:23:51.000Z",
+      "language": "en",
+      "countryCodes": [
+        "KE"
+      ]
+    },
+    {
+      "id": "src.ethiopianbusinessreview_et:1eoy25g",
+      "sourceId": "src.ethiopianbusinessreview_et",
+      "title": "IPDC Becomes Special Economic Zones Corporation as Ethiopia Widens Industrial Ambitions",
+      "summary": "#EBR_News Dec 29, 2026 The Industrial Parks Development Corporation (IPDC) has officially become the Ethiopian Special Economic Zones Corporation (SEZco), marking a shift from building and leasing factory sheds towards running broader investment hubs that combine industry, trade, logistics, agriculture, services and technology. The corporation unveiled its new name and logo at a launch ceremony […",
+      "url": "https://ethiopianbusinessreview.net/ipdc-becomes-special-economic-zones-corporation-as-ethiopia-widens-industrial-ambitions/",
+      "publishedAt": "2026-12-29T17:14:01.000Z",
+      "language": "en",
+      "countryCodes": [
+        "ET"
+      ]
+    },
+    {
+      "id": "src.premiumtimes_ng:9ftwo9",
+      "sourceId": "src.premiumtimes_ng",
+      "title": "Tinubu proposes raising tax-free income threshold to N1.2 million, cutting corporate tax to 25%",
+      "summary": "“We want small businesses to become medium-sized, medium-sized businesses to become large enterprises, and Nigerian enterprises to become globally competitive multinationals,” Mr Tinubu said.\nThe post Tinubu proposes raising tax-free income threshold to N1.2 million, cutting corporate tax to 25% appeared first on Premium Times Nigeria.",
+      "url": "https://www.premiumtimesng.com/business/business-news/935542-tinubu-proposes-raising-tax-free-income-threshold-to-n1-2-million-cutting-corporate-tax-to-25.html",
+      "publishedAt": "2026-12-29T17:04:14.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.premiumtimes_ng:rpbsuj",
+      "sourceId": "src.premiumtimes_ng",
+      "title": "How motorists can register for FG’s ethanol-blended petrol trial – NMDPRA",
+      "summary": "The pilot involves testing a blend comprising 90 per cent Premium Motor Spirit (PMS) and 10 per cent anhydrous ethanol at selected filling stations in Lagos and Abuja.\nThe post How motorists can register for FG’s ethanol-blended petrol trial – NMDPRA appeared first on Premium Times Nigeria.",
+      "url": "https://www.premiumtimesng.com/business/business-news/935540-how-motorists-can-register-for-fgs-ethanol-blended-petrol-trial-nmdpra.html",
+      "publishedAt": "2026-12-29T16:58:36.000Z",
+      "language": "en",
+      "countryCodes": [
+        "NG"
+      ]
+    },
+    {
+      "id": "src.myjoyonline_gh:2tygp1",
+      "sourceId": "src.myjoyonline_gh",
+      "title": "Telecel Cash and Star Oil partner to reward customers",
+      "summary": "Telecel Cash and Star Oil have launched Fuel Rewards Programme initiative aimed at accelerating digital payment adoption while rewarding customers who use Telecel Cash to pay for fuel at participating Star Oil stations nationwide.",
+      "url": "https://www.myjoyonline.com/telecel-cash-and-star-oil-partner-to-reward-customers/",
+      "publishedAt": "2026-12-29T16:25:52.000Z",
+      "language": "en",
+      "countryCodes": []
+    },
     {
       "id": "src.premiumtimes_ng:1qz3xf3",
       "sourceId": "src.premiumtimes_ng",
@@ -746,7 +1989,7 @@
       "countryCodes": []
     },
     {
-      "id": "src.gdelt:8:https://finance.eastmoney.com/a/202612293966671624.html",
+      "id": "src.gdelt:6:https://finance.eastmoney.com/a/202612293966671624.html",
       "sourceId": "src.gdelt",
       "title": "2026年全球货币市场复盘 ： 美元领涨 、 非美货币分化 _ 东方财富网",
       "summary": "",
@@ -877,6 +2120,16 @@
       "url": "https://biznakenya.com/how-much-to-send-and-withdraw-money-on-m-pesa/",
       "publishedAt": "2026-12-29T04:00:35.000Z",
       "language": "en",
+      "countryCodes": []
+    },
+    {
+      "id": "src.gdelt:23:https://forex.cnfol.com/jingjiyaowen/20261229/32456263.shtml",
+      "sourceId": "src.gdelt",
+      "title": "尼日利亚阿尔及利亚推进跨撒哈拉管道 ， 2027年拟投13亿美元 _ 汇市观察 _ 外汇 _ 中金在线",
+      "summary": "",
+      "url": "https://forex.cnfol.com/jingjiyaowen/20261229/32456263.shtml",
+      "publishedAt": "2026-12-29T02:15:00.000Z",
+      "language": "Chinese",
       "countryCodes": []
     },
     {
@@ -1992,505 +3245,6 @@
       "language": "en",
       "countryCodes": [
         "GH"
-      ]
-    },
-    {
-      "id": "src.moneyweb_za:mp7vxx",
-      "sourceId": "src.moneyweb_za",
-      "title": "Trump aide Mike Waltz says Cuba is shaky, isolated as pressure rises",
-      "summary": "Trump and his top officials have stepped up their rhetoric against Cuba after a year of mounting pressure on the island’s economy.",
-      "url": "https://www.moneyweb.co.za/news/international/trump-aide-mike-waltz-says-cuba-is-shaky-isolated-as-pressure-rises/",
-      "publishedAt": "2026-12-27T12:35:54.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.businessday_ng:1hwofdp",
-      "sourceId": "src.businessday_ng",
-      "title": "Nigeria’s 10 most profitable listed companies in 2026",
-      "summary": "In the nine months of 2026, Nigeria’s top 10 biggest companies accounted for 83.85 percent of total revenue earned by\nread more Nigeria’s 10 most profitable listed companies in 2026",
-      "url": "https://businessday.ng/companies/article/nigerias-10-most-profitable-listed-companies-in-2026/",
-      "publishedAt": "2026-12-27T12:27:28.000Z",
-      "language": "en",
-      "countryCodes": [
-        "NG"
-      ]
-    },
-    {
-      "id": "src.businessday_ng:nevewx",
-      "sourceId": "src.businessday_ng",
-      "title": "Nigeria’s 10 largest companies by assets in 2026",
-      "summary": "Nigeria’s largest companies expanded their asset base by 25 percent in the nine months to September 2026, but their ability\nread more Nigeria’s 10 largest companies by assets in 2026",
-      "url": "https://businessday.ng/companies/article/nigerias-10-largest-companies-by-assets-in-2026/",
-      "publishedAt": "2026-12-27T12:20:28.000Z",
-      "language": "en",
-      "countryCodes": [
-        "NG"
-      ]
-    },
-    {
-      "id": "src.businessday_ng:a8nk9p",
-      "sourceId": "src.businessday_ng",
-      "title": "Romano dismisses Osimhen January transfer rumours",
-      "summary": "Fabrizio Romano, Italian journalist and football transfer expert, has dismissed speculation that Victor Osimhen could leave Galatasaray during the January\nread more Romano dismisses Osimhen January transfer rumours",
-      "url": "https://businessday.ng/sports/article/romano-dismisses-osimhen-january-transfer-rumours/",
-      "publishedAt": "2026-12-27T11:56:54.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.ethiopianbusinessreview_et:1rvii2y",
-      "sourceId": "src.ethiopianbusinessreview_et",
-      "title": "Mustafe Says He Did Not Tell Shabelle Bank Depositors to Leave",
-      "summary": "By Betegbar yaregal #EBR_News Dec 27, 2026 Somali Regional State President Mustafe Mohamud Omar has said he was not telling depositors to take their money out of Shabelle Bank S.C., responding to remarks that spread on social media and raised questions about who the lender belongs to. Shabelle is the first full-fledged bank established in […]",
-      "url": "https://ethiopianbusinessreview.net/mustafe-says-he-did-not-tell-shabelle-bank-depositors-to-leave/",
-      "publishedAt": "2026-12-27T11:30:26.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.premiumtimes_ng:1xmoitc",
-      "sourceId": "src.premiumtimes_ng",
-      "title": "Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi",
-      "summary": "On Thursday, Mr Ekwo directed the Attorney General of the Federation and the Nigerian Police Force to refrain from apprehending, detaining, or prosecuting Mr Obiejesi.\nThe post Judge twice sanctioned by NJC gives controversial ruling in case involving Otedola, Obiejesi appeared first on Premium Times Nigeria.",
-      "url": "https://www.premiumtimesng.com/business/business-news/935083-judge-twice-sanctioned-by-njc-gives-controversial-ruling-in-case-involving-otedola-obiejesi.html",
-      "publishedAt": "2026-12-27T11:23:48.000Z",
-      "language": "en",
-      "countryCodes": [
-        "NG"
-      ]
-    },
-    {
-      "id": "src.businessday_ng:rza7pw",
-      "sourceId": "src.businessday_ng",
-      "title": "Why poor loan appraisal is trapping Nigerian households and small businesses in debt, by Bisiriyu",
-      "summary": "Kazeem Bisiriyu, chief risk and compliance officer at Accion Microfinance Bank, brings a sharp, practical view of credit administration, microfinance\nread more Why poor loan appraisal is trapping Nigerian households and small businesses in debt, by Bisiriyu",
-      "url": "https://businessday.ng/life/article/why-poor-loan-appraisal-is-trapping-nigerian-households-and-small-businesses-in-debt-by-bisiriyu/",
-      "publishedAt": "2026-12-27T10:59:13.000Z",
-      "language": "en",
-      "countryCodes": [
-        "NG"
-      ]
-    },
-    {
-      "id": "src.businessday_ng:15bu0cs",
-      "sourceId": "src.businessday_ng",
-      "title": "Deji Oluokun turns Hunan exchange into 15-piece exhibition bridging Nigeria and China",
-      "summary": "Deji Oluokun,Lagos-based photographer is preparing a 15-piece solo exhibition inspired by his cultural exchange in China’s Hunan province, using visual\nread more  Deji Oluokun turns Hunan exchange into 15-piece exhibition bridging Nigeria and China",
-      "url": "https://businessday.ng/life/article/deji-oluokun-turns-hunan-exchange-into-15-piece-exhibition-bridging-nigeria-and-china/",
-      "publishedAt": "2026-12-27T10:53:01.000Z",
-      "language": "en",
-      "countryCodes": [
-        "NG"
-      ]
-    },
-    {
-      "id": "src.ethiopianbusinessreview_et:1nm3zay",
-      "sourceId": "src.ethiopianbusinessreview_et",
-      "title": "Siket Bank’s Pre-Tax Profit Climbs to 1.5 Billion Birr as Deposits Nearly Double",
-      "summary": "#EBR_News Dec 27, 2026 Siket Bank earned a profit before tax of 1.5 billion Birr in the 2025/26 fiscal year, regaining much of the ground it lost in its costly first year of reporting as a commercial bank. The result is about 21pc higher than the 1.24 billion Birr recorded in 2024/25. The bank also […]",
-      "url": "https://ethiopianbusinessreview.net/siket-banks-pre-tax-profit-climbs-to-1-5-billion-birr-as-deposits-nearly-double/",
-      "publishedAt": "2026-12-27T10:26:06.000Z",
-      "language": "en",
-      "countryCodes": [
-        "ET"
-      ]
-    },
-    {
-      "id": "src.ethiopianbusinessreview_et:hqbtgf",
-      "sourceId": "src.ethiopianbusinessreview_et",
-      "title": "Finance Ministry Redraws Customs Tariffs to Favour Local Assembly and Manufacturing",
-      "summary": "#EBR_News Dec 27, 2026 The Ministry of Finance has amended a wide range of customs duties, widening the advantage for several industries that assemble or process goods locally over those that import them finished. The changes reach vehicles, steel, plastics, packaging, household appliances, industrial machinery and clean energy equipment. According to the directive, tariff […]",
-      "url": "https://ethiopianbusinessreview.net/finance-ministry-redraws-customs-tariffs-to-favour-local-assembly-and-manufacturing/",
-      "publishedAt": "2026-12-27T09:51:01.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.nairametrics_ng:1fwun3",
-      "sourceId": "src.nairametrics_ng",
-      "title": "10 Financial mistakes Nigerians should avoid in 2027",
-      "summary": "Earning more is not enough in 2027.\nThe post 10 Financial mistakes Nigerians should avoid in 2027 appeared first on Nairametrics.",
-      "url": "https://nairametrics.com/2026/12/27/10-financial-mistakes-nigerians-should-avoid-in-2027/",
-      "publishedAt": "2026-12-27T09:38:47.000Z",
-      "language": "en",
-      "countryCodes": [
-        "NG"
-      ]
-    },
-    {
-      "id": "src.nairametrics_ng:18hwjik",
-      "sourceId": "src.nairametrics_ng",
-      "title": "Vitafoam grows full-year profit by 50% to N21.78 billion, proposes N5.30 dividend",
-      "summary": "Vitafoam Nigeria Plc has reported a profit after tax of N21.78 billion for the financial year ended September 30, 2026, representing a 49.84% increase from the N14.54 billion recorded in the previous financial year.\nThe post Vitafoam grows full-year profit by 50% to N21.78 billion, proposes N5.30 dividend appeared first on Nairametrics.",
-      "url": "https://nairametrics.com/2026/12/27/vitafoam-grows-full-year-profit-by-50-to-n21-78-billion-proposes-n5-30-dividend/",
-      "publishedAt": "2026-12-27T09:08:25.000Z",
-      "language": "en",
-      "countryCodes": [
-        "NG"
-      ]
-    },
-    {
-      "id": "src.ghanabusinessnews_gh:9anp86",
-      "sourceId": "src.ghanabusinessnews_gh",
-      "title": "CSIR breaks ground for $13m solar-powered headquarters complex",
-      "summary": "The Council for Scientific and Industrial Research (CSIR) has begun construction of a $13 million solar-powered head office building complex in Accra.  \nThe post CSIR breaks ground for $13m solar-powered headquarters complex   appeared first on Ghana Business News.",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/csir-breaks-ground-for-13m-solar-powered-headquarters-complex/",
-      "publishedAt": "2026-12-27T09:00:05.000Z",
-      "language": "en",
-      "countryCodes": [
-        "GH"
-      ]
-    },
-    {
-      "id": "src.nairametrics_ng:1v7uk8e",
-      "sourceId": "src.nairametrics_ng",
-      "title": "Education officers seek Tinubu’s waiver over 5-13 years of promotion stagnation",
-      "summary": "Education officers in Federal Government Colleges have appealed to President Bola Tinubu to grant a presidential waiver to facilitate the promotion of officers who have remained on the same grade levels for between five and 13 years despite passing promotion examinations and interviews.\nThe post Education officers seek Tinubu’s waiver over 5-13 years of promotion stagnation appeared first on Naira",
-      "url": "https://nairametrics.com/2026/12/27/education-officers-seek-tinubus-waiver-over-5-13-years-of-promotion-stagnation/",
-      "publishedAt": "2026-12-27T08:58:51.000Z",
-      "language": "en",
-      "countryCodes": [
-        "NG"
-      ]
-    },
-    {
-      "id": "src.ghanabusinessnews_gh:wywnwx",
-      "sourceId": "src.ghanabusinessnews_gh",
-      "title": "Mother and daughter stranded in Munich Airport transit area return to Syria",
-      "summary": "A Syrian mother and her 4-year-old daughter have been flown back to Syria after one and a half months in the transit area of Munich Airport, the German Interior Ministry confirmed on Saturday.\nThe post Mother and daughter stranded in Munich Airport transit area return to Syria appeared first on Ghana Business News.",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/mother-and-daughter-stranded-in-munich-airport-transit-area-return-to-syria/",
-      "publishedAt": "2026-12-27T08:56:58.000Z",
-      "language": "en",
-      "countryCodes": [
-        "GH"
-      ]
-    },
-    {
-      "id": "src.businesstoday_ke:fuux35",
-      "sourceId": "src.businesstoday_ke",
-      "title": "Police, Reservists Recover 98 Animals After Turkana Raid",
-      "summary": "Police officers and reservists have recovered 98 stolen livestock following an armed bandit raid on a village in northwestern Turkana County. Gunmen attacked several homesteads in Karisakol Village at around 8:00 a.m. on Saturday, December 26, making off with an unspecified number of animals, the National Police Service (NPS) said.on Sunday, December 27. “Upon receiving […]",
-      "url": "https://businesstoday.co.ke/police-reservists-recover-98-animals-after-turkana-raid/",
-      "publishedAt": "2026-12-27T08:53:13.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.ghanabusinessnews_gh:10ps67i",
-      "sourceId": "src.ghanabusinessnews_gh",
-      "title": "CSIR land losses escalate as Minister moves for Cabinet action",
-      "summary": "Thousands of acres of land belonging to the Council for Scientific and Industrial Research (CSIR) have been lost to encroachment, prompting a ministerial push to initiate Cabinet intervention to protect the remaining properties. \nThe post CSIR land losses escalate as Minister moves for Cabinet action  appeared first on Ghana Business News.",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/csir-land-losses-escalate-as-minister-moves-for-cabinet-action/",
-      "publishedAt": "2026-12-27T08:50:10.000Z",
-      "language": "en",
-      "countryCodes": [
-        "GH"
-      ]
-    },
-    {
-      "id": "src.ghanabusinessnews_gh:1vb621q",
-      "sourceId": "src.ghanabusinessnews_gh",
-      "title": "ECG activates Katamanso substation to improve electricity supply",
-      "summary": "The Electricity Company of Ghana (ECG), Accra East Region, has commenced operations at a new substation at Katamanso to improve electricity supply and reduce frequent power interruptions in parts of the Greater Accra Region.\nThe post ECG activates Katamanso substation to improve electricity supply  appeared first on Ghana Business News.",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/ecg-activates-katamanso-substation-to-improve-electricity-supply/",
-      "publishedAt": "2026-12-27T08:38:24.000Z",
-      "language": "en",
-      "countryCodes": [
-        "GH"
-      ]
-    },
-    {
-      "id": "src.ghanabusinessnews_gh:16dr1aw",
-      "sourceId": "src.ghanabusinessnews_gh",
-      "title": "24-Hour Economy: Ports create 1,400 jobs, DVLA 1,700; 268 filling stations operate shifts",
-      "summary": "The Ghana Ports and Harbours Authority (GPHA) has created about 1,400 jobs, while the Driver and Vehicle Licensing Authority (DVLA) has generated 1,700 jobs under the government’s 24-Hour Economy initiative. \nThe post 24-Hour Economy: Ports create 1,400 jobs, DVLA 1,700; 268 filling stations operate shifts  appeared first on Ghana Business News.",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/24-hour-economy-ports-create-1400-jobs-dvla-1700-268-filling-stations-operate-shifts/",
-      "publishedAt": "2026-12-27T08:32:33.000Z",
-      "language": "en",
-      "countryCodes": [
-        "GH"
-      ]
-    },
-    {
-      "id": "src.nairametrics_ng:1nol2wv",
-      "sourceId": "src.nairametrics_ng",
-      "title": "Tinubu orders probe into Christmas stampedes in Cross River, Bauchi",
-      "summary": "President Bola Tinubu has directed relevant authorities to investigate the stampedes that claimed lives in Cross River and Bauchi States during the Christmas season, while ordering that injured victims receive the best possible medical care.\nThe post Tinubu orders probe into Christmas stampedes in Cross River, Bauchi appeared first on Nairametrics.",
-      "url": "https://nairametrics.com/2026/12/27/tinubu-orders-probe-into-christmas-stampedes-in-cross-river-bauchi/",
-      "publishedAt": "2026-12-27T08:31:10.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.ghanabusinessnews_gh:pxzh15",
-      "sourceId": "src.ghanabusinessnews_gh",
-      "title": "Decoupling alone will not solve port congestion – Borderless Alliance",
-      "summary": "Mr Ziad Hamoui, the Chairman of Borderless Alliance, has cautioned that separating shipping-line cargo release from customs clearance alone will not resolve congestion and delays at Ghana’s ports without addressing other inefficiencies across the logistics chain.   \nThe post Decoupling alone will not solve port congestion – Borderless Alliance    appeared first on Ghana Business News.",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/decoupling-alone-will-not-solve-port-congestion-borderless-alliance/",
-      "publishedAt": "2026-12-27T08:28:00.000Z",
-      "language": "en",
-      "countryCodes": [
-        "GH"
-      ]
-    },
-    {
-      "id": "src.ghanabusinessnews_gh:6mdk70",
-      "sourceId": "src.ghanabusinessnews_gh",
-      "title": "Medical emergencies account for 80% of cases at GAR Hospital",
-      "summary": "Medical emergencies, including fever, vomiting, high blood pressure and breathing difficulties, accounted for about 80 per cent of cases recorded at the Greater Accra Regional (GAR) Hospital during the Christmas festivities.\nThe post Medical emergencies account for 80% of cases at GAR Hospital appeared first on Ghana Business News.",
-      "url": "https://www.ghanabusinessnews.com/2026/12/27/medical-emergencies-account-for-80-of-cases-at-gar-hospital/",
-      "publishedAt": "2026-12-27T08:25:07.000Z",
-      "language": "en",
-      "countryCodes": [
-        "GH"
-      ]
-    },
-    {
-      "id": "src.businesstoday_ke:11rcq8y",
-      "sourceId": "src.businesstoday_ke",
-      "title": "Court Battle Over Fake Nation Obituary Ends With Ksh4 Million Payout to Jimi Wanjigi",
-      "summary": "In a judgment delivered in Nairobi on Friday, 18th December, 2026, the court awarded each of the two appellants KSh2 million, closing a legal battle triggered by the announcement that Wanjigi had died following an armed robbery in Nairobi.",
-      "url": "https://businesstoday.co.ke/court-battle-over-fake-nation-obituary-ends-with-ksh4-million-payout-to-jimi-wanjigi/",
-      "publishedAt": "2026-12-27T08:10:14.000Z",
-      "language": "en",
-      "countryCodes": [
-        "KE"
-      ]
-    },
-    {
-      "id": "src.moneyweb_za:njdrcy",
-      "sourceId": "src.moneyweb_za",
-      "title": "Why 2026 was still a good year for the climate",
-      "summary": "The COP talks might have fallen apart, but the world made some inroads in renewable energy and climate tech funding.",
-      "url": "https://www.moneyweb.co.za/news/international/why-2026-was-still-a-good-year-for-the-climate/",
-      "publishedAt": "2026-12-27T07:56:33.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.businesstoday_ke:1ljces1",
-      "sourceId": "src.businesstoday_ke",
-      "title": "Global Advisors Communications Wins 27 Awards in Debut Year",
-      "summary": "Public relations and public affairs firm Global Advisors Communications (GA) has won 27 regional and international awards in its first year of operation, including top honours for government and crisis communications. The company said it has secured accolades across five major industry programmes, led by a joint crisis campaign with the United Arab Emirates (UAE) […]",
-      "url": "https://businesstoday.co.ke/global-advisors-communications-wins-27-awards-in-debut-year/",
-      "publishedAt": "2026-12-27T07:45:45.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.businesstoday_ke:7uu6fj",
-      "sourceId": "src.businesstoday_ke",
-      "title": "For DFIs, Strategic Communication Should Go Beyond the Press Release",
-      "summary": "Africa’s development institutions thus face the challenge of confidently communicating their stories, underpinning these narratives with evidence, and proactively engaging the public with purpose.",
-      "url": "https://businesstoday.co.ke/for-dfis-strategic-communication-should-go-beyond-the-press-release/",
-      "publishedAt": "2026-12-27T07:02:13.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.businesstoday_ke:25unex",
-      "sourceId": "src.businesstoday_ke",
-      "title": "Western Kenya Leaders Endorse Ruto’s 2027 Bid at Bukhungu III",
-      "summary": "Western Kenya leaders rallied behind President William Ruto’s 2027 re-election bid on Saturday, December 26, during the Bukhungu III declaration, calling for regional unity to secure bargaining power and national influence. As police maintained tight security at Bukhungu Stadium, Prime Cabinet Secretary (PCS) Musalia Mudavadi and other seniour political top eggs argued that a second […]",
-      "url": "https://businesstoday.co.ke/western-kenya-leaders-endorse-rutos-2027-bid-at-bukhungu-iii/",
-      "publishedAt": "2026-12-27T06:55:05.000Z",
-      "language": "en",
-      "countryCodes": [
-        "KE"
-      ]
-    },
-    {
-      "id": "src.myjoyonline_gh:1uvsf5h",
-      "sourceId": "src.myjoyonline_gh",
-      "title": "Maize price crashes from GH¢600 to GH¢180 as Sissala farmers demand Grains Board",
-      "summary": "Commercial farmers and youth leaders in the Sissala enclave of the Upper West Region are demanding the establishment of a Sissala Grains Board and a common grain market to protect farmers from falling cereal prices and alleged exploitation by middlemen.",
-      "url": "https://www.myjoyonline.com/maize-price-crashes-from-gh%c2%a2600-to-gh%c2%a2180-as-sissala-farmers-demand-grains-board/",
-      "publishedAt": "2026-12-27T03:17:00.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.addisfortune_et:1f50cq",
-      "sourceId": "src.addisfortune_et",
-      "title": "State Enterprises Can Erase Old Debts, Not Forgive Them",
-      "summary": "Our subscribers to the print edition are entitled to get a bonus in a form of early access to our digital edition.Use the bank detail...",
-      "url": "https://addisfortune.news/state-enterprises-can-erase-old-debts-not-forgive-them",
-      "publishedAt": "2026-12-27T03:00:28.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.standardmedia_ke:xh0987",
-      "sourceId": "src.standardmedia_ke",
-      "title": "Deal with US State to boost Kenya's Boran cattle market",
-      "summary": "Kenya's indigenous Boran cattle breed could be heading for a bigger role in the international beef industry as a partnership with the State of Nebraska in the US opens opportunities in livestock.",
-      "url": "https://www.standardmedia.co.ke/business/article/2001564926/deal-with-us-state-to-boost-kenya-s-boran-cattle-market",
-      "publishedAt": "2026-12-27T03:00:00.000Z",
-      "language": "en",
-      "countryCodes": [
-        "KE"
-      ]
-    },
-    {
-      "id": "src.addisfortune_et:17c1bad",
-      "sourceId": "src.addisfortune_et",
-      "title": "Duty-free Cars Stall on an Order Nobody Wrote Down",
-      "summary": "Our subscribers to the print edition are entitled to get a bonus in a form of early access to our digital edition.Use the bank detail...",
-      "url": "https://addisfortune.news/duty-free-cars-stall-on-an-order-nobody-wrote-down",
-      "publishedAt": "2026-12-27T02:59:10.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.addisfortune_et:fl9kid",
-      "sourceId": "src.addisfortune_et",
-      "title": "Hotels Face a Single Gatekeeper for COP32 Guests",
-      "summary": "Our subscribers to the print edition are entitled to get a bonus in a form of early access to our digital edition.Use the bank detail...",
-      "url": "https://addisfortune.news/hotels-face-a-single-gatekeeper-for-cop32-guests",
-      "publishedAt": "2026-12-27T02:57:50.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.addisfortune_et:whgqc1",
-      "sourceId": "src.addisfortune_et",
-      "title": "Public Housing Gets Lower CBE Loans While Businesses Pay More",
-      "summary": "The state-owned Commercial Bank of Ethiopia (CBE) is about to charge governments less than it charges its business borrowers. Beginning January 2027, housing projects financed...",
-      "url": "https://addisfortune.news/public-housing-gets-lower-cbe-loans-while-businesses-pay-more",
-      "publishedAt": "2026-12-27T02:56:50.000Z",
-      "language": "en",
-      "countryCodes": [
-        "ET"
-      ]
-    },
-    {
-      "id": "src.addisfortune_et:rftzzx",
-      "sourceId": "src.addisfortune_et",
-      "title": "Informal Workers May Save for Pension by Phone, Once Rules Exist",
-      "summary": "Ethiopians with seasonal work or informal occupations will be able to save for old age through their phones in their pockets. Their retirement accounts will...",
-      "url": "https://addisfortune.news/informal-workers-may-save-for-pension-by-phone-once-rules-exist",
-      "publishedAt": "2026-12-27T02:55:13.000Z",
-      "language": "en",
-      "countryCodes": [
-        "ET"
-      ]
-    },
-    {
-      "id": "src.addisfortune_et:kijgvb",
-      "sourceId": "src.addisfortune_et",
-      "title": "Capital Market Tribunal Puts a Steep Price on Big Appeals",
-      "summary": "Our subscribers to the print edition are entitled to get a bonus in a form of early access to our digital edition.Use the bank detail...",
-      "url": "https://addisfortune.news/capital-market-tribunal-puts-a-steep-price-on-big-appeals",
-      "publishedAt": "2026-12-27T02:54:57.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.capitalethiopia_et:z0fl38",
-      "sourceId": "src.capitalethiopia_et",
-      "title": "Put your money to work: Saving money is making you poor",
-      "summary": "We have been taught to believe that saving money is the foundation of financial success. From childhood, the message is remarkably consistent – spend less than you earn, avoid unnecessary purchases, put money aside, and prepare for a rainy day. It sounds sensible, responsible, and financially intelligent. After all, how can anyone build wealth without […]",
-      "url": "https://capitalethiopia.com/2026/12/27/put-your-money-to-work-saving-money-is-making-you-poor/",
-      "publishedAt": "2026-12-27T02:08:00.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.capitalethiopia_et:1cl20wy",
-      "sourceId": "src.capitalethiopia_et",
-      "title": "Famine to Hit Several Areas of South Sudan Imminently, Experts Warn",
-      "summary": "Famine is expected to hit several areas of South Sudan between now and the end of March, according to a United Nations-backed panel of independent experts. The warning was made on Monday by the Famine Review Committee (FRC), a group of independent food security and nutrition experts affiliated with the UN-backed Integrated Food Security Phase […]",
-      "url": "https://capitalethiopia.com/2026/12/27/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn/",
-      "publishedAt": "2026-12-27T02:07:00.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.capitalethiopia_et:pmzifd",
-      "sourceId": "src.capitalethiopia_et",
-      "title": "Gaddafi’s Former Military Ally Completes Family Power Transfer as 39-Year-Old Son Takes Over Command in North Africa’s Oil-Rich Libya",
-      "summary": "The appointment, confirmed on December 21 by Abdullah Bliheg, spokesperson for the eastern-based House of Representatives, makes Saddam the leader of the Libyan National Army (LNA), which controls much of eastern and southern Libya. The development formalises a transfer that had been taking shape since Khalifa appointed his son deputy commander-in-chief in August 2025, according […]",
-      "url": "https://capitalethiopia.com/2026/12/27/gaddafis-former-military-ally-completes-family-power-transfer-as-39-year-old-son-takes-over-command-in-north-africas-oil-rich-libya/",
-      "publishedAt": "2026-12-27T02:06:00.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.capitalethiopia_et:nf4ay2",
-      "sourceId": "src.capitalethiopia_et",
-      "title": "Diplomats Press UN Council to Release Sudan Arms Report amid UAE Allegations",
-      "summary": "Diplomats pressed the U.N. Security Council on Monday to publish a delayed report by U.N. sanctions monitors on Sudan, as Western envoys warned that outside backers are prolonging a war marked by drone strikes and famine risks. he open briefing, requested by Denmark and Latvia, followed a technical rollover of the Darfur sanctions regime on […]",
-      "url": "https://capitalethiopia.com/2026/12/27/diplomats-press-un-council-to-release-sudan-arms-report-amid-uae-allegations/",
-      "publishedAt": "2026-12-27T02:06:00.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.moneyweb_za:15rsdmi",
-      "sourceId": "src.moneyweb_za",
-      "title": "Employee burnout puts business performance under pressure",
-      "summary": "New figures highlight the extent of employee mental health challenges and the cost of workplace stress.",
-      "url": "https://www.moneyweb.co.za/news/south-africa/employee-burnout-puts-business-performance-under-pressure/",
-      "publishedAt": "2026-12-27T02:03:40.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.moneyweb_za:3orh1h",
-      "sourceId": "src.moneyweb_za",
-      "title": "Why anti-money laundering reforms are falling short in Nigeria and Kenya",
-      "summary": "Both countries’ intelligence units send suspicious transaction reports to investigators, but do not always learn whether they lead to a case or asset recovery.",
-      "url": "https://www.moneyweb.co.za/moneyweb-opinion/why-anti-money-laundering-reforms-are-falling-short-in-nigeria-and-kenya/",
-      "publishedAt": "2026-12-27T02:00:41.000Z",
-      "language": "en",
-      "countryCodes": [
-        "NG",
-        "KE"
-      ]
-    },
-    {
-      "id": "src.moneyweb_za:8hcnis",
-      "sourceId": "src.moneyweb_za",
-      "title": "Thailand’s tourism comeback slips further out of reach",
-      "summary": "Weaker arrivals from China and Malaysia, two of the country’s biggest sources of tourists, along with travel disruptions linked to the Middle East conflict and growing competition from Vietnam, are contributing to the likely second straight decline this year.",
-      "url": "https://www.moneyweb.co.za/news/international/thailands-tourism-comeback-slips-further-out-of-reach/",
-      "publishedAt": "2026-12-26T22:55:19.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.moneyweb_za:1lpfu0l",
-      "sourceId": "src.moneyweb_za",
-      "title": "Singapore courts AI firms in edge over rival Hong Kong",
-      "summary": "The city-state is becoming a test bed for whether AI tools can scale across Asia, adapting to different languages, tastes and markets.",
-      "url": "https://www.moneyweb.co.za/news/international/singapore-courts-ai-firms-in-edge-over-rival-hong-kong/",
-      "publishedAt": "2026-12-26T22:05:21.000Z",
-      "language": "en",
-      "countryCodes": []
-    },
-    {
-      "id": "src.myjoyonline_gh:i6clqp",
-      "sourceId": "src.myjoyonline_gh",
-      "title": "Mobile money transactions hit nearly GH¢5 trillion as MMFL rewards 107 agents and merchants",
-      "summary": "MobileMoney Fintech Limited (MMFL) has honoured 107 outstanding mobile money agents and merchants in the Greater Accra Region, as the company pushes to expand digital financial services beyond traditional money transfers and cash withdrawals.",
-      "url": "https://www.myjoyonline.com/mobile-money-transactions-hit-nearly-gh%c2%a25-trillion-as-mmfl-rewards-107-agents-and-merchants/",
-      "publishedAt": "2026-12-26T21:44:00.000Z",
-      "language": "en",
-      "countryCodes": [
-        "GH"
-      ]
-    },
-    {
-      "id": "src.nairametrics_ng:67frk",
-      "sourceId": "src.nairametrics_ng",
-      "title": "20 killed in Bauchi Christmas stampede, second deadly crowd crush in two days",
-      "summary": "At least 20 people have been killed and several others injured in a stampede during an annual Christmas celebration in Bauchi State, marking the second deadly crowd crush in Nigeria within two days.\nThe post 20 killed in Bauchi Christmas stampede, second deadly crowd crush in two days appeared first on Nairametrics.",
-      "url": "https://nairametrics.com/2026/12/26/20-killed-in-bauchi-christmas-stampede-second-deadly-crowd-crush-in-two-days/",
-      "publishedAt": "2026-12-26T15:51:12.000Z",
-      "language": "en",
-      "countryCodes": [
-        "NG"
       ]
     }
   ]
